@@ -1,0 +1,308 @@
+{
+  "tpnn_config": {
+    "h1": 32,
+    "dropout": 0.1,
+    "weight_decay": 0.0001,
+    "lr": 0.003
+  },
+  "shape_dtype_checks": {
+    "TPNN": {
+      "params": 5250,
+      "output_shape": [
+        16,
+        3
+      ],
+      "layers": [
+        {
+          "layer": "cog.0",
+          "in_shape": [
+            16,
+            79
+          ],
+          "out_shape": [
+            16,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "cog.3",
+          "in_shape": [
+            16,
+            32
+          ],
+          "out_shape": [
+            16,
+            16
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "cog_out",
+          "in_shape": [
+            16,
+            16
+          ],
+          "out_shape": [
+            16,
+            1
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "phy.0",
+          "in_shape": [
+            16,
+            49
+          ],
+          "out_shape": [
+            16,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "phy.3",
+          "in_shape": [
+            16,
+            32
+          ],
+          "out_shape": [
+            16,
+            16
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "phy_out",
+          "in_shape": [
+            16,
+            16
+          ],
+          "out_shape": [
+            16,
+            1
+          ],
+          "dtype": "torch.float32"
+        }
+      ]
+    },
+    "TPNN_no_disparity_weight": {
+      "params": 12546,
+      "output_shape": [
+        16,
+        3
+      ],
+      "layers": [
+        {
+          "layer": "cog.0",
+          "in_shape": [
+            16,
+            79
+          ],
+          "out_shape": [
+            16,
+            64
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "cog.3",
+          "in_shape": [
+            16,
+            64
+          ],
+          "out_shape": [
+            16,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "cog_out",
+          "in_shape": [
+            16,
+            32
+          ],
+          "out_shape": [
+            16,
+            1
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "phy.0",
+          "in_shape": [
+            16,
+            49
+          ],
+          "out_shape": [
+            16,
+            64
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "phy.3",
+          "in_shape": [
+            16,
+            64
+          ],
+          "out_shape": [
+            16,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "phy_out",
+          "in_shape": [
+            16,
+            32
+          ],
+          "out_shape": [
+            16,
+            1
+          ],
+          "dtype": "torch.float32"
+        }
+      ]
+    },
+    "TPNN_shared_layers": {
+      "params": 33199,
+      "output_shape": [
+        16,
+        3
+      ],
+      "layers": [
+        {
+          "layer": "trunk.0",
+          "in_shape": [
+            16,
+            95
+          ],
+          "out_shape": [
+            16,
+            178
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "trunk.3",
+          "in_shape": [
+            16,
+            178
+          ],
+          "out_shape": [
+            16,
+            89
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "c",
+          "in_shape": [
+            16,
+            89
+          ],
+          "out_shape": [
+            16,
+            1
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "q",
+          "in_shape": [
+            16,
+            89
+          ],
+          "out_shape": [
+            16,
+            1
+          ],
+          "dtype": "torch.float32"
+        }
+      ]
+    },
+    "PlainMLP_param_matched": {
+      "params": 33289,
+      "output_shape": [
+        16,
+        3
+      ],
+      "layers": [
+        {
+          "layer": "net.0",
+          "in_shape": [
+            16,
+            95
+          ],
+          "out_shape": [
+            16,
+            178
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "net.3",
+          "in_shape": [
+            16,
+            178
+          ],
+          "out_shape": [
+            16,
+            89
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "layer": "out",
+          "in_shape": [
+            16,
+            89
+          ],
+          "out_shape": [
+            16,
+            3
+          ],
+          "dtype": "torch.float32"
+        }
+      ]
+    }
+  },
+  "initial_loss": {
+    "observed": 5.795345425605774,
+    "expected_if_outputs_near_zero": 5.7930943965911865,
+    "ratio_obs_to_expected": 1.0003885710918006
+  },
+  "tiny_batch_overfit": {
+    "n": 32,
+    "steps": 3000,
+    "start_train_loss": 7.106048107147217,
+    "final_train_loss": 1.0107760184396852e-09
+  },
+  "random_labels_val_permuted": true,
+  "random_labels_test_R2": {
+    "cognitive": -0.003912210464477539,
+    "physical": -0.010886073112487793,
+    "imbalance": -0.011874079704284668
+  },
+  "grad_norm_summary": {
+    "min_across_epochs_layers": 0.44904437324693125,
+    "max_across_epochs_layers": 1.49885731550955,
+    "final_epoch_grad_norms": {
+      "layer0": 1.2189254356968788,
+      "layer1": 0.558628386066806,
+      "layer2": 1.0699970260743172,
+      "layer3": 0.44904437324693125
+    }
+  },
+  "dead_relu_fraction_train": {
+    "layer0": 0.0,
+    "layer1": 0.0,
+    "layer2": 0.0,
+    "layer3": 0.0
+  },
+  "best_epoch_seed0": 7
+}

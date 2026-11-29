@@ -1,0 +1,51 @@
+{
+  "method": "IPW-weighted test MSE (ensemble means); weights = 1/P(included | baseline covariates) from cell 13, clipped to [0.05, 0.95]; applied to test rows only, no retraining",
+  "implemented": true,
+  "n_test": 1649,
+  "models": {
+    "TPNN": {
+      "weighted_mse": {
+        "cognitive": 0.32022954415514326,
+        "physical": 0.29501850653455336,
+        "imbalance": 0.6224814711311749
+      },
+      "unweighted_mse": {
+        "cognitive": 0.31164735555648804,
+        "physical": 0.295404851436615,
+        "imbalance": 0.6137913465499878
+      }
+    },
+    "GradientBoosting": {
+      "weighted_mse": {
+        "cognitive": 0.31797574765041997,
+        "physical": 0.29831786186902776,
+        "imbalance": 0.6323844138400159
+      },
+      "unweighted_mse": {
+        "cognitive": 0.3097824857721045,
+        "physical": 0.29820842443581835,
+        "imbalance": 0.6230838221621021
+      }
+    },
+    "PersistenceBaseline": {
+      "weighted_mse": {
+        "cognitive": 0.4719273771117196,
+        "physical": 0.43020569559364047,
+        "imbalance": 0.7876418383154091
+      },
+      "unweighted_mse": {
+        "cognitive": 0.46371662616729736,
+        "physical": 0.430972158908844,
+        "imbalance": 0.7813525795936584
+      }
+    }
+  },
+  "weight_summary": {
+    "min": 1.2463078669368801,
+    "median": 1.629581119931022,
+    "max": 2.281252247502411,
+    "effective_n": 1635.7121402581265
+  },
+  "tpnn_minus_hgb_weighted_imbalance_mse": -0.009902942708840956,
+  "tpnn_minus_hgb_unweighted_imbalance_mse": -0.009292475612114326
+}

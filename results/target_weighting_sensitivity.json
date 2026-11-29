@@ -1,0 +1,41 @@
+{
+  "definition": "Cognitive composite weightings of train-standardised Wave-9 reading (X9RSCALK5) and math (X9MSCALK5) IRT scores; each variant is re-standardised on TRAIN only. Validation-only comparison - the test split is never used.",
+  "primary": "primary_50_50",
+  "variants": {
+    "primary_50_50": {
+      "weighting": "primary_50_50",
+      "val_corr_with_primary_y_cog": 1.0,
+      "val_mean_abs_diff_vs_primary": 0.0,
+      "val_var": 0.997273325920105,
+      "persistence_baseline_val_MSE": 0.44650569558143616
+    },
+    "w_read_0.25_math_0.75": {
+      "weighting": "w_read_0.25_math_0.75",
+      "val_corr_with_primary_y_cog": 0.9818324962576404,
+      "val_mean_abs_diff_vs_primary": 0.14622372388839722,
+      "val_var": 1.0127346515655518,
+      "persistence_baseline_val_MSE": 0.44930046796798706
+    },
+    "w_read_0.75_math_0.25": {
+      "weighting": "w_read_0.75_math_0.25",
+      "val_corr_with_primary_y_cog": 0.9813810815294904,
+      "val_mean_abs_diff_vs_primary": 0.14609046280384064,
+      "val_var": 0.9884060025215149,
+      "persistence_baseline_val_MSE": 0.4831956923007965
+    },
+    "reading_only": {
+      "weighting": "reading_only",
+      "val_corr_with_primary_y_cog": 0.9304112101276566,
+      "val_mean_abs_diff_vs_primary": 0.28209060430526733,
+      "val_var": 0.9871445894241333,
+      "persistence_baseline_val_MSE": 0.5491205453872681
+    },
+    "math_only": {
+      "weighting": "math_only",
+      "val_corr_with_primary_y_cog": 0.9335025173600277,
+      "val_mean_abs_diff_vs_primary": 0.2829160988330841,
+      "val_var": 1.0313829183578491,
+      "persistence_baseline_val_MSE": 0.4874865412712097
+    }
+  }
+}

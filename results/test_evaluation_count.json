@@ -1,0 +1,87 @@
+{
+  "n_held_out_test_sites": 15,
+  "n_cv_fold_held_out_sites": 5,
+  "sites": [
+    {
+      "site": "cell15_ols_determinism_check_test_R2",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell19_sanity_random_label_test_R2",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell21_run_benchmark[standard]_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell21_run_benchmark[hard_variant]_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell23_learning_curves_seed0_and_train_size_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell25_robustness_noise_missingblock_calibration_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_build_feature_bundle_ols_check[UpTo_W4_1stGrade]",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_eval_extended_benchmark[horizon_UpTo_W4_1stGrade]_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_build_feature_bundle_ols_check[UpTo_W7_3rdGrade]",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_eval_extended_benchmark[horizon_UpTo_W7_3rdGrade]_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_eval_extended_benchmark[horizon_matched_K_d141]_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_eval_extended_benchmark[horizon_matched_K_d181]_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_eval_extended_benchmark[gain_target]_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_build_feature_bundle_ols_check[extra_physical_inputs]",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell33_eval_extended_benchmark[extra_physical_inputs]_test",
+      "kind": "held_out_test"
+    },
+    {
+      "site": "cell36_cv5_fold_0_held_out",
+      "kind": "cv_fold_held_out"
+    },
+    {
+      "site": "cell36_cv5_fold_1_held_out",
+      "kind": "cv_fold_held_out"
+    },
+    {
+      "site": "cell36_cv5_fold_2_held_out",
+      "kind": "cv_fold_held_out"
+    },
+    {
+      "site": "cell36_cv5_fold_3_held_out",
+      "kind": "cv_fold_held_out"
+    },
+    {
+      "site": "cell36_cv5_fold_4_held_out",
+      "kind": "cv_fold_held_out"
+    }
+  ],
+  "note": "Patch C (M11): each site is one place in the notebook code that scores a model on the held-out test split (13 expected in a full run: cell15 OLS determinism check; cell19 sanity random-label; cell21 standard + hard benchmarks; cell23 learning curves; cell25 robustness/calibration; cell33 horizon W4/W7 bundle OLS checks + extended benchmarks; cell34 gain benchmark; cell35 extra-physical bundle OLS check + benchmark). Several sites evaluate the test set repeatedly (per model/seed/fraction), so the number of individual test predictions is far larger than the site count. CV fold-held-out evaluations are counted separately (5 folds) - they use per-fold held-out schools, not the main test split. The subgroup cell (12C) only reads saved predictions and is not a test-evaluation site."
+}

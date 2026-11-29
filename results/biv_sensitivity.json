@@ -1,0 +1,9 @@
+{
+  "primary_modified_z_-5_+4": 0,
+  "lms_z_-5_+3": 40,
+  "lms_z_-5_+4": 0,
+  "no_removal_flagged": 0,
+  "no_removal_would_flag_primary_n": 0,
+  "n_children_scored": 18174,
+  "note": "Counts only - the primary BIV rule is NOT changed. LMS-z +3/+4 use the same -5 lower bound as the primary rule and vary only the upper bound; no-removal flags nobody and retains every child the primary rule would have set missing."
+}

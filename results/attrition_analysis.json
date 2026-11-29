@@ -1,0 +1,316 @@
+{
+  "n_total_raw": 18174,
+  "n_included": 11074,
+  "n_excluded": 7100,
+  "included_pct": 60.93320127654892,
+  "excluded_pct": 39.066798723451086,
+  "multiple_comparisons_note": "Unadjusted Welch two-sample t-test p-values across 16 baseline covariates are subject to multiple comparisons and large-sample sensitivity; prioritize standardized mean difference (SMD) magnitude over raw p-values.",
+  "covariates": [
+    {
+      "covariate": "X1RSCALK5",
+      "smd_included_minus_excluded": 0.10425165794460552,
+      "welch_t_pvalue": 1.920562261019933e-10,
+      "included_n": 9620,
+      "included_missing_pct": 13.129853711396064,
+      "included_mean": 54.531776590436586,
+      "included_sd": 11.603658393953824,
+      "excluded_n": 6049,
+      "excluded_missing_pct": 14.80281690140845,
+      "excluded_mean": 53.337914002314434,
+      "excluded_sd": 11.29777328018697
+    },
+    {
+      "covariate": "X2RSCALK5",
+      "smd_included_minus_excluded": 0.07410568663047727,
+      "welch_t_pvalue": 2.7733029846330318e-06,
+      "included_n": 10861,
+      "included_missing_pct": 1.9234242369514178,
+      "included_mean": 69.29214008838966,
+      "included_sd": 14.751682914770454,
+      "excluded_n": 6325,
+      "excluded_missing_pct": 10.915492957746478,
+      "excluded_mean": 68.20224912252965,
+      "excluded_sd": 14.662685312915553
+    },
+    {
+      "covariate": "X1MSCALK5",
+      "smd_included_minus_excluded": 0.1464431633417241,
+      "welch_t_pvalue": 3.3942464060140233e-19,
+      "included_n": 9572,
+      "included_missing_pct": 13.563301426765396,
+      "included_mean": 36.210504262432096,
+      "included_sd": 11.883552959281454,
+      "excluded_n": 6023,
+      "excluded_missing_pct": 15.169014084507044,
+      "excluded_mean": 34.522737888095634,
+      "excluded_sd": 11.155053835304173
+    },
+    {
+      "covariate": "X2MSCALK5",
+      "smd_included_minus_excluded": 0.138056058283421,
+      "welch_t_pvalue": 2.5495480189631645e-18,
+      "included_n": 10841,
+      "included_missing_pct": 2.10402745168864,
+      "included_mean": 50.534865344525414,
+      "included_sd": 13.428699270355237,
+      "excluded_n": 6302,
+      "excluded_missing_pct": 11.23943661971831,
+      "excluded_mean": 48.702230403046656,
+      "excluded_sd": 13.118631940707063
+    },
+    {
+      "covariate": "X1HEIGHT",
+      "smd_included_minus_excluded": 0.006748754133443931,
+      "welch_t_pvalue": 0.6806616302932782,
+      "included_n": 9633,
+      "included_missing_pct": 13.012461621816868,
+      "included_mean": 44.73993044742033,
+      "included_sd": 2.117805477819246,
+      "excluded_n": 6077,
+      "excluded_missing_pct": 14.408450704225354,
+      "excluded_mean": 44.725576764851084,
+      "excluded_sd": 2.1358842099625193
+    },
+    {
+      "covariate": "X2HEIGHT",
+      "smd_included_minus_excluded": -0.004999873841114316,
+      "welch_t_pvalue": 0.7525810054006752,
+      "included_n": 10853,
+      "included_missing_pct": 1.9956655228463067,
+      "included_mean": 45.90521745139593,
+      "included_sd": 2.168132100639896,
+      "excluded_n": 6324,
+      "excluded_missing_pct": 10.929577464788732,
+      "excluded_mean": 45.9161646110057,
+      "excluded_sd": 2.2106359491428176
+    },
+    {
+      "covariate": "X1WEIGHT",
+      "smd_included_minus_excluded": 0.025958494213759696,
+      "welch_t_pvalue": 0.11194626049174737,
+      "included_n": 9630,
+      "included_missing_pct": 13.039552104027452,
+      "included_mean": 47.223369678089306,
+      "included_sd": 9.108665957731711,
+      "excluded_n": 6073,
+      "excluded_missing_pct": 14.464788732394366,
+      "excluded_mean": 46.990408364893796,
+      "excluded_sd": 8.838047817654646
+    },
+    {
+      "covariate": "X2WEIGHT",
+      "smd_included_minus_excluded": 0.006144752086797946,
+      "welch_t_pvalue": 0.6976512531722845,
+      "included_n": 10843,
+      "included_missing_pct": 2.0859671302149176,
+      "included_mean": 50.04529189338745,
+      "included_sd": 9.995041623294462,
+      "excluded_n": 6321,
+      "excluded_missing_pct": 10.971830985915492,
+      "excluded_mean": 49.983997785160575,
+      "excluded_sd": 9.95498526497877
+    },
+    {
+      "covariate": "X1BMI",
+      "smd_included_minus_excluded": 0.034117689742696675,
+      "welch_t_pvalue": 0.03598981111447948,
+      "included_n": 9629,
+      "included_missing_pct": 13.048582264764313,
+      "included_mean": 16.52732110291827,
+      "included_sd": 2.458838062344365,
+      "excluded_n": 6073,
+      "excluded_missing_pct": 14.464788732394366,
+      "excluded_mean": 16.445982545694054,
+      "excluded_sd": 2.3068554721486962
+    },
+    {
+      "covariate": "X2BMI",
+      "smd_included_minus_excluded": 0.01776734154274183,
+      "welch_t_pvalue": 0.2600873338823153,
+      "included_n": 10842,
+      "included_missing_pct": 2.094997290951779,
+      "included_mean": 16.61864482567792,
+      "included_sd": 2.535999976114357,
+      "excluded_n": 6320,
+      "excluded_missing_pct": 10.985915492957748,
+      "excluded_mean": 16.574117484177215,
+      "excluded_sd": 2.4759081033817707
+    },
+    {
+      "covariate": "BIRTHWEIGHT_G",
+      "smd_included_minus_excluded": 0.07788817633534408,
+      "welch_t_pvalue": 1.901682506069446e-05,
+      "included_n": 8084,
+      "included_missing_pct": 27.000180603214734,
+      "included_mean": 3306.8683143154376,
+      "included_sd": 588.3799376591649,
+      "excluded_n": 4811,
+      "excluded_missing_pct": 32.23943661971831,
+      "excluded_mean": 3261.0680593766365,
+      "excluded_sd": 587.6713908322996
+    },
+    {
+      "covariate": "X12SESL",
+      "smd_included_minus_excluded": 0.09423789232718979,
+      "welch_t_pvalue": 7.114002917834717e-09,
+      "included_n": 10035,
+      "included_missing_pct": 9.3823370055987,
+      "included_mean": -0.0241293971101146,
+      "included_sd": 0.8277596039035005,
+      "excluded_n": 5942,
+      "excluded_missing_pct": 16.309859154929576,
+      "excluded_mean": -0.10036443958263211,
+      "excluded_sd": 0.7897207499732042
+    },
+    {
+      "covariate": "X12PAR1ED_I",
+      "smd_included_minus_excluded": 0.036473789989530075,
+      "welch_t_pvalue": 0.024357407828321347,
+      "included_n": 10046,
+      "included_missing_pct": 9.283005237493228,
+      "included_mean": 4.627015727652797,
+      "included_sd": 1.9461498008730038,
+      "excluded_n": 5959,
+      "excluded_missing_pct": 16.070422535211268,
+      "excluded_mean": 4.558482966940762,
+      "excluded_sd": 1.8092749316002281
+    },
+    {
+      "covariate": "X2POVTY",
+      "smd_included_minus_excluded": 0.12936802311984877,
+      "welch_t_pvalue": 1.1231480340009e-12,
+      "included_n": 8858,
+      "included_missing_pct": 20.01083619288423,
+      "included_mean": 2.305147888913976,
+      "included_sd": 0.8311281447706279,
+      "excluded_n": 4669,
+      "excluded_missing_pct": 34.23943661971831,
+      "excluded_mean": 2.1961876204754764,
+      "excluded_sd": 0.8532276713874082
+    },
+    {
+      "covariate": "X1KAGE_R",
+      "smd_included_minus_excluded": 0.018984191080908232,
+      "welch_t_pvalue": 0.24722951945654895,
+      "included_n": 9669,
+      "included_missing_pct": 12.687375835289869,
+      "included_mean": 67.48558175612783,
+      "included_sd": 4.419631570637069,
+      "excluded_n": 6106,
+      "excluded_missing_pct": 14.000000000000002,
+      "excluded_mean": 67.4002849656076,
+      "excluded_sd": 4.565274477749661
+    },
+    {
+      "covariate": "X_CHSEX_R",
+      "smd_included_minus_excluded": -0.0006278985288820102,
+      "welch_t_pvalue": 0.9671130280603397,
+      "included_n": 11074,
+      "included_missing_pct": 0.0,
+      "included_mean": 1.4877189813978688,
+      "included_sd": 0.4998717239471427,
+      "excluded_n": 7061,
+      "excluded_missing_pct": 0.5492957746478874,
+      "excluded_mean": 1.4880328565359013,
+      "excluded_sd": 0.4998921663290217
+    }
+  ],
+  "consort_flow": {
+    "n_raw_records": 18174,
+    "n_included": 11074,
+    "n_excluded": 7100,
+    "missing_by_reason_independent_counts": {
+      "reading_X9RSCALK5": 6747,
+      "math_X9MSCALK5": 6748,
+      "height_HAZ9": 7081,
+      "sex_X_CHSEX_R": 39,
+      "height_HAZ9_of_which_BIV_flagged": 0,
+      "height_HAZ9_of_which_missing_height_age_or_sex": 7081,
+      "height_HAZ9_decomposition_matches": true
+    },
+    "sequential_cascade_reading_math_height_sex": [
+      {
+        "reason": "reading_X9RSCALK5",
+        "column": "X9RSCALK5",
+        "n_newly_excluded": 6747
+      },
+      {
+        "reason": "math_X9MSCALK5",
+        "column": "X9MSCALK5",
+        "n_newly_excluded": 6
+      },
+      {
+        "reason": "height_HAZ9",
+        "column": "HAZ9",
+        "n_newly_excluded": 347
+      },
+      {
+        "reason": "sex_X_CHSEX_R",
+        "column": "X_CHSEX_R",
+        "n_newly_excluded": 0
+      }
+    ],
+    "n_excluded_missing_two_or_more_reasons": 6758,
+    "n_excluded_missing_no_listed_reason_check_should_be_0": 0
+  },
+  "ipw_sensitivity": {
+    "method": "IPW: LogisticRegression predicting inclusion from 16 baseline covariates; weights 1/p with p clipped to [0.05, 0.95]; applied to test-set ensemble-mean MSE in cell 21 (standard setting only); no retraining",
+    "implemented": true,
+    "n_fit_rows": 18174,
+    "n_included": 11074,
+    "n_covariates": 16,
+    "covariates": [
+      "X1RSCALK5",
+      "X2RSCALK5",
+      "X1MSCALK5",
+      "X2MSCALK5",
+      "X1HEIGHT",
+      "X2HEIGHT",
+      "X1WEIGHT",
+      "X2WEIGHT",
+      "X1BMI",
+      "X2BMI",
+      "BIRTHWEIGHT_G",
+      "X12SESL",
+      "X12PAR1ED_I",
+      "X2POVTY",
+      "X1KAGE_R",
+      "X_CHSEX_R"
+    ],
+    "coefficients": {
+      "X1RSCALK5": 0.0035122065708800953,
+      "X2RSCALK5": -0.04383490606546762,
+      "X1MSCALK5": 0.08433863449705616,
+      "X2MSCALK5": 0.09128769110271677,
+      "X1HEIGHT": 0.1367847186480662,
+      "X2HEIGHT": -0.1635569274529154,
+      "X1WEIGHT": -0.22123550270386977,
+      "X2WEIGHT": 0.18695993847583425,
+      "X1BMI": 0.18169246988670787,
+      "X2BMI": -0.08937157102655074,
+      "BIRTHWEIGHT_G": 0.046398848761095145,
+      "X12SESL": 0.30017891958342924,
+      "X12PAR1ED_I": -0.207706637322173,
+      "X2POVTY": -0.13681347872035157,
+      "X1KAGE_R": 0.00027436937511730213,
+      "X_CHSEX_R": 0.009012414898150658
+    },
+    "intercept": 0.4511482059559461,
+    "auc_inclusion_model": 0.5705672721537824,
+    "p_included_summary": {
+      "min": 0.41751089928285073,
+      "median": 0.6078621131023905,
+      "max": 0.8316885799766771
+    },
+    "ipw_weight_summary_included": {
+      "min": 1.202373128687234,
+      "median": 1.6287806861599043,
+      "max": 2.3807916366921713,
+      "effective_n": 10982.669990955173
+    },
+    "clip_bounds_p": [
+      0.05,
+      0.95
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "exploratory": true,
+  "executed": false,
+  "haz_reference": "CDC 2000 LMS stature-for-age (statage.csv), BIV bounds [-5, +4]",
+  "standardization": "Identical within-cohort z-standardization for both cognitive and CDC HAZ inputs/targets; ECLS-K train scaling for sex and age_k_months.",
+  "reason": "Young Lives data not supplied. UK Data Service classifies Young Lives as Safeguarded Data requiring personal account registration and End User Licence (EUL) acceptance.",
+  "expected_path": "/content/TPNN_colab_run/data/young_lives/young_lives_harmonized.csv",
+  "expected_columns": [
+    "sex",
+    "age_k_months",
+    "height_k_cm",
+    "cog_k",
+    "age_t_months",
+    "height_t_cm",
+    "cog_t"
+  ]
+}

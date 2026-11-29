@@ -1,0 +1,9 @@
+Model,Params,FLOPs_per_sample,Train_Time_s,Inference_ms_per_1k
+Persistence Baseline,5,-,0.007,0.435
+Linear Regression (OLS),288,-,0.03,0.424
+Ridge Regression,288,-,0.095,0.426
+Gradient Boosting (HGB),Tree ensemble,-,7.413,93.141
+Plain MLP (param-matched),33289,66038,4.943,2.254
+TPNN (shared trunk),33199,65860,5.21,2.271
+TPNN (lam_i = 0),12546,24704,4.294,1.421
+"TPNN (full, lam_i = 2)",5250,10304,2.956,1.004

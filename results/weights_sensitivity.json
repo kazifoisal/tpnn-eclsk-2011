@@ -1,0 +1,221 @@
+{
+  "weight_variable": "W9C19P_20",
+  "weight_available": true,
+  "weight_label": "W9 (C1C2C9)(P1_P2) FS WGT",
+  "weight_label_is_weight": true,
+  "psuid_available": true,
+  "n_analytic": 11074,
+  "claims": "Weighted descriptives are a sensitivity only; the candidate weight still requires verification against the User's Manual weight table (NCES 2019-051, ch. 4) before any population claim.",
+  "n_with_valid_weight": 8888,
+  "valid_weight_pct": 80.2600686292216,
+  "weight_summary_valid": {
+    "min": 31.068306,
+    "median": 351.646195,
+    "mean": 429.912678315144,
+    "max": 2365.28464,
+    "sum": 3821063.884865
+  },
+  "weighted_vs_unweighted": [
+    {
+      "covariate": "X1RSCALK5",
+      "n_nonmissing": 9620,
+      "unweighted_mean": 54.531776590436586,
+      "unweighted_sd": 11.603658393953824,
+      "weighted_mean": 54.56549503070473,
+      "n_weighted": 8846
+    },
+    {
+      "covariate": "X2RSCALK5",
+      "n_nonmissing": 10861,
+      "unweighted_mean": 69.29214008838966,
+      "unweighted_sd": 14.751682914770454,
+      "weighted_mean": 69.29913360843236,
+      "n_weighted": 8881
+    },
+    {
+      "covariate": "X1MSCALK5",
+      "n_nonmissing": 9572,
+      "unweighted_mean": 36.210504262432096,
+      "unweighted_sd": 11.883552959281454,
+      "weighted_mean": 36.07260671668154,
+      "n_weighted": 8814
+    },
+    {
+      "covariate": "X2MSCALK5",
+      "n_nonmissing": 10841,
+      "unweighted_mean": 50.534865344525414,
+      "unweighted_sd": 13.428699270355237,
+      "weighted_mean": 50.26909684387128,
+      "n_weighted": 8868
+    },
+    {
+      "covariate": "X1HEIGHT",
+      "n_nonmissing": 9633,
+      "unweighted_mean": 44.73993044742033,
+      "unweighted_sd": 2.117805477819246,
+      "weighted_mean": 44.76993216944617,
+      "n_weighted": 8860
+    },
+    {
+      "covariate": "X2HEIGHT",
+      "n_nonmissing": 10853,
+      "unweighted_mean": 45.90521745139593,
+      "unweighted_sd": 2.168132100639896,
+      "weighted_mean": 45.933550351743605,
+      "n_weighted": 8876
+    },
+    {
+      "covariate": "X1WEIGHT",
+      "n_nonmissing": 9630,
+      "unweighted_mean": 47.223369678089306,
+      "unweighted_sd": 9.108665957731711,
+      "weighted_mean": 47.37015447729035,
+      "n_weighted": 8858
+    },
+    {
+      "covariate": "X2WEIGHT",
+      "n_nonmissing": 10843,
+      "unweighted_mean": 50.04529189338745,
+      "unweighted_sd": 9.995041623294462,
+      "weighted_mean": 50.168374148500476,
+      "n_weighted": 8867
+    },
+    {
+      "covariate": "X1BMI",
+      "n_nonmissing": 9629,
+      "unweighted_mean": 16.52732110291827,
+      "unweighted_sd": 2.458838062344365,
+      "weighted_mean": 16.557179772551816,
+      "n_weighted": 8857
+    },
+    {
+      "covariate": "X2BMI",
+      "n_nonmissing": 10842,
+      "unweighted_mean": 16.61864482567792,
+      "unweighted_sd": 2.535999976114357,
+      "weighted_mean": 16.63886959329845,
+      "n_weighted": 8866
+    },
+    {
+      "covariate": "BIRTHWEIGHT_G",
+      "n_nonmissing": 8084,
+      "unweighted_mean": 3306.8683143154376,
+      "unweighted_sd": 588.3799376591649,
+      "weighted_mean": 3306.4628789566714,
+      "n_weighted": 7880
+    },
+    {
+      "covariate": "X12SESL",
+      "n_nonmissing": 10035,
+      "unweighted_mean": -0.0241293971101146,
+      "unweighted_sd": 0.8277596039035005,
+      "weighted_mean": -0.08074311282159692,
+      "n_weighted": 8853
+    },
+    {
+      "covariate": "X12PAR1ED_I",
+      "n_nonmissing": 10046,
+      "unweighted_mean": 4.627015727652797,
+      "unweighted_sd": 1.9461498008730038,
+      "weighted_mean": 4.570876087581076,
+      "n_weighted": 8863
+    },
+    {
+      "covariate": "X2POVTY",
+      "n_nonmissing": 8858,
+      "unweighted_mean": 2.305147888913976,
+      "unweighted_sd": 0.8311281447706279,
+      "weighted_mean": 2.2823618107144723,
+      "n_weighted": 7743
+    },
+    {
+      "covariate": "X1KAGE_R",
+      "n_nonmissing": 9669,
+      "unweighted_mean": 67.48558175612783,
+      "unweighted_sd": 4.419631570637069,
+      "weighted_mean": 67.4777204453632,
+      "n_weighted": 8882
+    },
+    {
+      "covariate": "X_CHSEX_R",
+      "n_nonmissing": 11074,
+      "unweighted_mean": 1.4877189813978688,
+      "unweighted_sd": 0.4998717239471427,
+      "weighted_mean": 1.4850099558221534,
+      "n_weighted": 8888
+    },
+    {
+      "covariate": "X9RSCALK5",
+      "n_nonmissing": 11074,
+      "unweighted_mean": 136.23479131298535,
+      "unweighted_sd": 15.609464879612656,
+      "weighted_mean": 136.41401276063806,
+      "n_weighted": 8888
+    },
+    {
+      "covariate": "X9MSCALK5",
+      "n_nonmissing": 11074,
+      "unweighted_mean": 119.8510889561134,
+      "unweighted_sd": 17.686734617585977,
+      "weighted_mean": 119.61781682909773,
+      "n_weighted": 8888
+    },
+    {
+      "covariate": "HAZ9",
+      "n_nonmissing": 11074,
+      "unweighted_mean": 0.414439663101507,
+      "unweighted_sd": 1.0150381978344423,
+      "weighted_mean": 0.4426606508091307,
+      "n_weighted": 8888
+    }
+  ],
+  "note": "Patch A R3: weighted means use valid weights only (finite and > 0) on non-missing values; models are NOT retrained with weights - the weighted test-metric sensitivity is in cell 21 (weights_sensitivity.json test_metric_sensitivity).",
+  "test_metric_sensitivity": {
+    "method": "Survey-weighted test MSE (ensemble means); weights = W9C19P_20 where finite and > 0; evaluation only, no retraining",
+    "implemented": true,
+    "weight_variable": "W9C19P_20",
+    "n_test": 1649,
+    "n_test_with_valid_weight": 1344,
+    "note": "Weighted MSE uses valid-weight test rows only; rows without a valid weight are excluded from the weighted (not the unweighted) computation. Weight is a candidate until verified against the User's Manual weight table - see provenance.json survey_design.",
+    "models": {
+      "TPNN": {
+        "weighted_mse": {
+          "cognitive": 0.30171964048744265,
+          "physical": 0.3061052514245644,
+          "imbalance": 0.6043409950654102
+        },
+        "unweighted_mse_valid_rows": {
+          "cognitive": 0.30199140310287476,
+          "physical": 0.28963151574134827,
+          "imbalance": 0.5946530699729919
+        }
+      },
+      "GradientBoosting": {
+        "weighted_mse": {
+          "cognitive": 0.29727256819032694,
+          "physical": 0.315736114085839,
+          "imbalance": 0.6159840785156595
+        },
+        "unweighted_mse_valid_rows": {
+          "cognitive": 0.29671966255802157,
+          "physical": 0.29392535510787204,
+          "imbalance": 0.5971626675434497
+        }
+      },
+      "PersistenceBaseline": {
+        "weighted_mse": {
+          "cognitive": 0.45059657129315506,
+          "physical": 0.43819254077542824,
+          "imbalance": 0.7712374496213726
+        },
+        "unweighted_mse_valid_rows": {
+          "cognitive": 0.44430994987487793,
+          "physical": 0.4336211383342743,
+          "imbalance": 0.7609734535217285
+        }
+      }
+    },
+    "tpnn_minus_hgb_weighted_imbalance_mse": -0.011643083450249336,
+    "tpnn_minus_hgb_unweighted_imbalance_mse_valid_rows": -0.0025095975704577667
+  }
+}

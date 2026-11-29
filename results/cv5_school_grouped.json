@@ -1,0 +1,978 @@
+{
+  "n_folds": 5,
+  "cv_seeds_per_fold": [
+    0,
+    1,
+    2
+  ],
+  "grouping": "GroupKFold on disjoint union-find school clusters (S1_ID, S2_ID, S9_ID; excluding 9xxx); train-only target standardization, imputation, and scaling refit inside every fold.",
+  "hyperparameters_used": "Tuned Standard hyperparameters (BEST_ALPHA, BEST_HGB, BEST_NN) with fold-internal disjoint school-grouped validation split for neural early stopping.",
+  "hyperparameter_reuse_limitation": "PUB M4: BEST_* were tuned on the MAIN train/val split and reused in every CV fold, so the CV estimate is NOT fully nested and is slightly optimistic. Fold-internal preprocessing/target standardisation/imputation/scaling ARE refit per fold. State this in the paper; do not present CV as independent confirmation of the tuned result.",
+  "folds": [
+    {
+      "fold": 0,
+      "n_inner_train": 7513,
+      "n_inner_val": 1346,
+      "n_test": 2215,
+      "n_test_school_clusters": 178,
+      "models": {
+        "MeanPredictor": {
+          "cognitive_MSE": 1.0298398733139038,
+          "cognitive_MAE": 0.8060367107391357,
+          "cognitive_R2": -0.00020754337310791016,
+          "physical_MSE": 1.058154582977295,
+          "physical_MAE": 0.8309826254844666,
+          "physical_R2": -1.1205673217773438e-05,
+          "imbalance_MSE": 1.9866666793823242,
+          "imbalance_MAE": 1.1142892837524414,
+          "imbalance_R2": -6.270408630371094e-05,
+          "macro_f1": 0.26821370750134915
+        },
+        "PersistenceBaseline": {
+          "cognitive_MSE": 0.4968182444572449,
+          "cognitive_MAE": 0.5394929051399231,
+          "cognitive_R2": 0.5174770355224609,
+          "physical_MSE": 0.515545129776001,
+          "physical_MAE": 0.544647216796875,
+          "physical_R2": 0.5127829909324646,
+          "imbalance_MSE": 0.9138919115066528,
+          "imbalance_MAE": 0.7387728095054626,
+          "imbalance_R2": 0.5399584770202637,
+          "macro_f1": 0.5745134592445188
+        },
+        "LinearRegression": {
+          "cognitive_MSE": 0.38316112756729126,
+          "cognitive_MAE": 0.47147423028945923,
+          "cognitive_R2": 0.6278638243675232,
+          "physical_MSE": 0.36014413833618164,
+          "physical_MAE": 0.4365638792514801,
+          "physical_R2": 0.6596450805664062,
+          "imbalance_MSE": 0.7593813538551331,
+          "imbalance_MAE": 0.6599036455154419,
+          "imbalance_R2": 0.6177371144294739,
+          "macro_f1": 0.6739971326276383
+        },
+        "Ridge": {
+          "cognitive_MSE": 0.38249146938323975,
+          "cognitive_MAE": 0.47131288051605225,
+          "cognitive_R2": 0.6285141706466675,
+          "physical_MSE": 0.3597121238708496,
+          "physical_MAE": 0.43643173575401306,
+          "physical_R2": 0.6600533127784729,
+          "imbalance_MSE": 0.7569173574447632,
+          "imbalance_MAE": 0.65854811668396,
+          "imbalance_R2": 0.618977427482605,
+          "macro_f1": 0.674830806038145
+        },
+        "GradientBoosting": {
+          "cognitive_MSE": 0.3542852927419224,
+          "cognitive_MAE": 0.4487161091790975,
+          "cognitive_R2": 0.6559087736381767,
+          "physical_MSE": 0.35657314247691835,
+          "physical_MAE": 0.43803672309313146,
+          "physical_R2": 0.6630197799531851,
+          "imbalance_MSE": 0.7336866663785772,
+          "imbalance_MAE": 0.6463669409657432,
+          "imbalance_R2": 0.6306714794314999,
+          "macro_f1": 0.6790072047078407
+        },
+        "PlainMLP_param_matched": {
+          "cognitive_MSE": 0.34792424241701764,
+          "cognitive_MAE": 0.44650476177533466,
+          "cognitive_R2": 0.6620868047078451,
+          "physical_MSE": 0.36637070775032043,
+          "physical_MAE": 0.4434701402982076,
+          "physical_R2": 0.6537606120109558,
+          "imbalance_MSE": 0.7169736623764038,
+          "imbalance_MAE": 0.6371888319651285,
+          "imbalance_R2": 0.6390845974286398,
+          "macro_f1": 0.689800171455214
+        },
+        "TPNN_shared_layers": {
+          "cognitive_MSE": 0.34748173753420514,
+          "cognitive_MAE": 0.44580282767613727,
+          "cognitive_R2": 0.6625165939331055,
+          "physical_MSE": 0.36546462774276733,
+          "physical_MAE": 0.44547945261001587,
+          "physical_R2": 0.6546168724695841,
+          "imbalance_MSE": 0.7139650384585062,
+          "imbalance_MAE": 0.6356799006462097,
+          "imbalance_R2": 0.6405991117159525,
+          "macro_f1": 0.6901152169088339
+        },
+        "TPNN_no_disparity_weight": {
+          "cognitive_MSE": 0.3466032346089681,
+          "cognitive_MAE": 0.4449475407600403,
+          "cognitive_R2": 0.6633698145548502,
+          "physical_MSE": 0.36010653773943585,
+          "physical_MAE": 0.43843063712120056,
+          "physical_R2": 0.6596805453300476,
+          "imbalance_MSE": 0.7160274783770243,
+          "imbalance_MAE": 0.6376664837201437,
+          "imbalance_R2": 0.6395608981450399,
+          "macro_f1": 0.6955350859227928
+        },
+        "TPNN": {
+          "cognitive_MSE": 0.34544756015141803,
+          "cognitive_MAE": 0.4468596080938975,
+          "cognitive_R2": 0.6644922296206156,
+          "physical_MSE": 0.3686230778694153,
+          "physical_MAE": 0.4449315269788106,
+          "physical_R2": 0.6516319910685221,
+          "imbalance_MSE": 0.727330227692922,
+          "imbalance_MAE": 0.6431894302368164,
+          "imbalance_R2": 0.6338712374369303,
+          "macro_f1": 0.6877272637357489
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "n_inner_train": 7517,
+      "n_inner_val": 1342,
+      "n_test": 2215,
+      "n_test_school_clusters": 178,
+      "models": {
+        "MeanPredictor": {
+          "cognitive_MSE": 1.0554341077804565,
+          "cognitive_MAE": 0.8216143250465393,
+          "cognitive_R2": -0.0005472898483276367,
+          "physical_MSE": 0.9835331439971924,
+          "physical_MAE": 0.7969205379486084,
+          "physical_R2": -0.0013924837112426758,
+          "imbalance_MSE": 1.9699100255966187,
+          "imbalance_MAE": 1.120227575302124,
+          "imbalance_R2": -0.0018929243087768555,
+          "macro_f1": 0.26713564213564217
+        },
+        "PersistenceBaseline": {
+          "cognitive_MSE": 0.4864574074745178,
+          "cognitive_MAE": 0.5529789328575134,
+          "cognitive_R2": 0.5388402938842773,
+          "physical_MSE": 0.4363051950931549,
+          "physical_MAE": 0.5119163393974304,
+          "physical_R2": 0.5557721853256226,
+          "imbalance_MSE": 0.8748583793640137,
+          "imbalance_MAE": 0.7303711771965027,
+          "imbalance_R2": 0.5550484657287598,
+          "macro_f1": 0.5848448506492873
+        },
+        "LinearRegression": {
+          "cognitive_MSE": 0.38783207535743713,
+          "cognitive_MAE": 0.4843832552433014,
+          "cognitive_R2": 0.6323367357254028,
+          "physical_MSE": 0.3150384724140167,
+          "physical_MAE": 0.41488465666770935,
+          "physical_R2": 0.6792409420013428,
+          "imbalance_MSE": 0.7105117440223694,
+          "imbalance_MAE": 0.645485520362854,
+          "imbalance_R2": 0.6386349201202393,
+          "macro_f1": 0.6694021713866269
+        },
+        "Ridge": {
+          "cognitive_MSE": 0.38679420948028564,
+          "cognitive_MAE": 0.4836854040622711,
+          "cognitive_R2": 0.633320689201355,
+          "physical_MSE": 0.3139802813529968,
+          "physical_MAE": 0.4146457016468048,
+          "physical_R2": 0.6803183555603027,
+          "imbalance_MSE": 0.706519365310669,
+          "imbalance_MAE": 0.6445300579071045,
+          "imbalance_R2": 0.6406654119491577,
+          "macro_f1": 0.6707449290659523
+        },
+        "GradientBoosting": {
+          "cognitive_MSE": 0.35910482580499226,
+          "cognitive_MAE": 0.464229564870265,
+          "cognitive_R2": 0.6595701015193617,
+          "physical_MSE": 0.3104051164589246,
+          "physical_MAE": 0.41715331068161515,
+          "physical_R2": 0.6839583940942499,
+          "imbalance_MSE": 0.67770861385767,
+          "imbalance_MAE": 0.6354525904128252,
+          "imbalance_R2": 0.6553185360026698,
+          "macro_f1": 0.6742971446711957
+        },
+        "PlainMLP_param_matched": {
+          "cognitive_MSE": 0.3496908446153005,
+          "cognitive_MAE": 0.45973249276479083,
+          "cognitive_R2": 0.6684944828351339,
+          "physical_MSE": 0.31544094284375507,
+          "physical_MAE": 0.42176172137260437,
+          "physical_R2": 0.6788311799367269,
+          "imbalance_MSE": 0.6539719104766846,
+          "imbalance_MAE": 0.6243116656939188,
+          "imbalance_R2": 0.6673909624417623,
+          "macro_f1": 0.6864816839892159
+        },
+        "TPNN_shared_layers": {
+          "cognitive_MSE": 0.34976011514663696,
+          "cognitive_MAE": 0.46032514174779254,
+          "cognitive_R2": 0.6684288183848063,
+          "physical_MSE": 0.31840822100639343,
+          "physical_MAE": 0.42479689915974933,
+          "physical_R2": 0.6758099993069967,
+          "imbalance_MSE": 0.6598338087399801,
+          "imbalance_MAE": 0.6278363267580668,
+          "imbalance_R2": 0.6644095977147421,
+          "macro_f1": 0.6806499977419954
+        },
+        "TPNN_no_disparity_weight": {
+          "cognitive_MSE": 0.34560418128967285,
+          "cognitive_MAE": 0.4561663766702016,
+          "cognitive_R2": 0.6723686257998148,
+          "physical_MSE": 0.31569913029670715,
+          "physical_MAE": 0.4192868173122406,
+          "physical_R2": 0.6785683234532675,
+          "imbalance_MSE": 0.6598553657531738,
+          "imbalance_MAE": 0.6256253123283386,
+          "imbalance_R2": 0.6643986701965332,
+          "macro_f1": 0.6943513212906368
+        },
+        "TPNN": {
+          "cognitive_MSE": 0.3501981496810913,
+          "cognitive_MAE": 0.46196649471918744,
+          "cognitive_R2": 0.6680135528246561,
+          "physical_MSE": 0.3166150748729706,
+          "physical_MAE": 0.42225176095962524,
+          "physical_R2": 0.6776357094446818,
+          "imbalance_MSE": 0.6670584281285604,
+          "imbalance_MAE": 0.6311801671981812,
+          "imbalance_R2": 0.6607351700464884,
+          "macro_f1": 0.6796974892582042
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "n_inner_train": 7521,
+      "n_inner_val": 1338,
+      "n_test": 2215,
+      "n_test_school_clusters": 178,
+      "models": {
+        "MeanPredictor": {
+          "cognitive_MSE": 0.8855215907096863,
+          "cognitive_MAE": 0.7617475986480713,
+          "cognitive_R2": -0.011120319366455078,
+          "physical_MSE": 0.9457212090492249,
+          "physical_MAE": 0.7857365608215332,
+          "physical_R2": -0.0008772611618041992,
+          "imbalance_MSE": 1.680673599243164,
+          "imbalance_MAE": 1.0505411624908447,
+          "imbalance_R2": -0.009763360023498535,
+          "macro_f1": 0.2759107347622828
+        },
+        "PersistenceBaseline": {
+          "cognitive_MSE": 0.4344255328178406,
+          "cognitive_MAE": 0.5169184803962708,
+          "cognitive_R2": 0.5039573907852173,
+          "physical_MSE": 0.4480324387550354,
+          "physical_MAE": 0.5132781863212585,
+          "physical_R2": 0.5258375406265259,
+          "imbalance_MSE": 0.7791504263877869,
+          "imbalance_MAE": 0.6940771341323853,
+          "imbalance_R2": 0.5318796634674072,
+          "macro_f1": 0.593366566365617
+        },
+        "LinearRegression": {
+          "cognitive_MSE": 0.3586231768131256,
+          "cognitive_MAE": 0.46293944120407104,
+          "cognitive_R2": 0.5905112028121948,
+          "physical_MSE": 0.30962321162223816,
+          "physical_MAE": 0.40911054611206055,
+          "physical_R2": 0.6723190546035767,
+          "imbalance_MSE": 0.6623076796531677,
+          "imbalance_MAE": 0.6321078538894653,
+          "imbalance_R2": 0.6020798087120056,
+          "macro_f1": 0.6515443339561694
+        },
+        "Ridge": {
+          "cognitive_MSE": 0.3569389879703522,
+          "cognitive_MAE": 0.46213412284851074,
+          "cognitive_R2": 0.592434287071228,
+          "physical_MSE": 0.3086981773376465,
+          "physical_MAE": 0.4087185859680176,
+          "physical_R2": 0.6732980012893677,
+          "imbalance_MSE": 0.6591517925262451,
+          "imbalance_MAE": 0.6311280131340027,
+          "imbalance_R2": 0.6039758920669556,
+          "macro_f1": 0.6510024376743847
+        },
+        "GradientBoosting": {
+          "cognitive_MSE": 0.32014125922461945,
+          "cognitive_MAE": 0.43042268530003563,
+          "cognitive_R2": 0.6344512284700856,
+          "physical_MSE": 0.3080590684173772,
+          "physical_MAE": 0.41220313715241136,
+          "physical_R2": 0.6739744157073301,
+          "imbalance_MSE": 0.6412146360016625,
+          "imbalance_MAE": 0.617944469080249,
+          "imbalance_R2": 0.6147526679942867,
+          "macro_f1": 0.6582645785746957
+        },
+        "PlainMLP_param_matched": {
+          "cognitive_MSE": 0.32743310928344727,
+          "cognitive_MAE": 0.4389982521533966,
+          "cognitive_R2": 0.6261251370112101,
+          "physical_MSE": 0.32038235664367676,
+          "physical_MAE": 0.4197733203570048,
+          "physical_R2": 0.6609324216842651,
+          "imbalance_MSE": 0.6400276819864908,
+          "imbalance_MAE": 0.6152695218722025,
+          "imbalance_R2": 0.6154658198356628,
+          "macro_f1": 0.6544648853198359
+        },
+        "TPNN_shared_layers": {
+          "cognitive_MSE": 0.32806570331255597,
+          "cognitive_MAE": 0.43875957528750104,
+          "cognitive_R2": 0.6254028081893921,
+          "physical_MSE": 0.3193048338095347,
+          "physical_MAE": 0.4192933738231659,
+          "physical_R2": 0.6620727976163229,
+          "imbalance_MSE": 0.6425670186678568,
+          "imbalance_MAE": 0.6162149906158447,
+          "imbalance_R2": 0.6139401396115621,
+          "macro_f1": 0.6544960136262218
+        },
+        "TPNN_no_disparity_weight": {
+          "cognitive_MSE": 0.3283302088578542,
+          "cognitive_MAE": 0.43686193227767944,
+          "cognitive_R2": 0.6251007715861002,
+          "physical_MSE": 0.3178672194480896,
+          "physical_MAE": 0.417074054479599,
+          "physical_R2": 0.6635942260424296,
+          "imbalance_MSE": 0.6427821119626363,
+          "imbalance_MAE": 0.6150169968605042,
+          "imbalance_R2": 0.6138109167416891,
+          "macro_f1": 0.6632232225085692
+        },
+        "TPNN": {
+          "cognitive_MSE": 0.333553284406662,
+          "cognitive_MAE": 0.4422786633173625,
+          "cognitive_R2": 0.6191369295120239,
+          "physical_MSE": 0.3217000961303711,
+          "physical_MAE": 0.4194403489430745,
+          "physical_R2": 0.6595378120740255,
+          "imbalance_MSE": 0.6505023241043091,
+          "imbalance_MAE": 0.6208061377207438,
+          "imbalance_R2": 0.6091725627581278,
+          "macro_f1": 0.6595371013461852
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "n_inner_train": 7521,
+      "n_inner_val": 1338,
+      "n_test": 2215,
+      "n_test_school_clusters": 179,
+      "models": {
+        "MeanPredictor": {
+          "cognitive_MSE": 1.0607542991638184,
+          "cognitive_MAE": 0.8142034411430359,
+          "cognitive_R2": -0.00307309627532959,
+          "physical_MSE": 0.9942876696586609,
+          "physical_MAE": 0.812183678150177,
+          "physical_R2": -0.00013554096221923828,
+          "imbalance_MSE": 1.915845274925232,
+          "imbalance_MAE": 1.111094355583191,
+          "imbalance_R2": -0.002463221549987793,
+          "macro_f1": 0.2667027807872878
+        },
+        "PersistenceBaseline": {
+          "cognitive_MSE": 0.504315197467804,
+          "cognitive_MAE": 0.5505104660987854,
+          "cognitive_R2": 0.5231082439422607,
+          "physical_MSE": 0.48046863079071045,
+          "physical_MAE": 0.5262031555175781,
+          "physical_R2": 0.5167055130004883,
+          "imbalance_MSE": 0.8799239993095398,
+          "imbalance_MAE": 0.73115473985672,
+          "imbalance_R2": 0.5395810604095459,
+          "macro_f1": 0.5792195619618047
+        },
+        "LinearRegression": {
+          "cognitive_MSE": 0.40163424611091614,
+          "cognitive_MAE": 0.49156424403190613,
+          "cognitive_R2": 0.6202056407928467,
+          "physical_MSE": 0.33118706941604614,
+          "physical_MAE": 0.42995962500572205,
+          "physical_R2": 0.6668651103973389,
+          "imbalance_MSE": 0.7360067963600159,
+          "imbalance_MAE": 0.663489580154419,
+          "imbalance_R2": 0.6148855686187744,
+          "macro_f1": 0.6460989362770401
+        },
+        "Ridge": {
+          "cognitive_MSE": 0.40041282773017883,
+          "cognitive_MAE": 0.4909585416316986,
+          "cognitive_R2": 0.6213606595993042,
+          "physical_MSE": 0.3310486376285553,
+          "physical_MAE": 0.4300384819507599,
+          "physical_R2": 0.6670043468475342,
+          "imbalance_MSE": 0.735322117805481,
+          "imbalance_MAE": 0.6632091403007507,
+          "imbalance_R2": 0.6152437925338745,
+          "macro_f1": 0.6414577632367507
+        },
+        "GradientBoosting": {
+          "cognitive_MSE": 0.3761131861462683,
+          "cognitive_MAE": 0.4686703504302135,
+          "cognitive_R2": 0.6443389512424116,
+          "physical_MSE": 0.33483544088182815,
+          "physical_MAE": 0.4350361165838345,
+          "physical_R2": 0.6631952622871663,
+          "imbalance_MSE": 0.7256184614219691,
+          "imbalance_MAE": 0.6575885821177098,
+          "imbalance_R2": 0.6203212182685965,
+          "macro_f1": 0.6444997298105983
+        },
+        "PlainMLP_param_matched": {
+          "cognitive_MSE": 0.3665405213832855,
+          "cognitive_MAE": 0.4668311874071757,
+          "cognitive_R2": 0.6533910830815634,
+          "physical_MSE": 0.3375370701154073,
+          "physical_MAE": 0.44053082664807636,
+          "physical_R2": 0.6604777177174886,
+          "imbalance_MSE": 0.7011303106943766,
+          "imbalance_MAE": 0.6492563684781393,
+          "imbalance_R2": 0.6331345836321512,
+          "macro_f1": 0.6517160279139226
+        },
+        "TPNN_shared_layers": {
+          "cognitive_MSE": 0.36697612206141156,
+          "cognitive_MAE": 0.4670581618944804,
+          "cognitive_R2": 0.6529791553815206,
+          "physical_MSE": 0.33503668506940204,
+          "physical_MAE": 0.4406728943188985,
+          "physical_R2": 0.6629928151766459,
+          "imbalance_MSE": 0.7105962634086609,
+          "imbalance_MAE": 0.6528193155924479,
+          "imbalance_R2": 0.6281815568606058,
+          "macro_f1": 0.6484547831441391
+        },
+        "TPNN_no_disparity_weight": {
+          "cognitive_MSE": 0.362078328927358,
+          "cognitive_MAE": 0.46463631590207416,
+          "cognitive_R2": 0.6576106150945028,
+          "physical_MSE": 0.3297973871231079,
+          "physical_MAE": 0.43422946333885193,
+          "physical_R2": 0.6682629386583964,
+          "imbalance_MSE": 0.707280695438385,
+          "imbalance_MAE": 0.6503249009450277,
+          "imbalance_R2": 0.6299163897832235,
+          "macro_f1": 0.6543109557888229
+        },
+        "TPNN": {
+          "cognitive_MSE": 0.3787701427936554,
+          "cognitive_MAE": 0.4743702212969462,
+          "cognitive_R2": 0.6418264706929525,
+          "physical_MSE": 0.3388238549232483,
+          "physical_MAE": 0.4408392111460368,
+          "physical_R2": 0.659183402856191,
+          "imbalance_MSE": 0.726207454999288,
+          "imbalance_MAE": 0.6594216028849283,
+          "imbalance_R2": 0.6200129985809326,
+          "macro_f1": 0.6441756316564209
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "n_inner_train": 7523,
+      "n_inner_val": 1337,
+      "n_test": 2214,
+      "n_test_school_clusters": 178,
+      "models": {
+        "MeanPredictor": {
+          "cognitive_MSE": 0.9600222706794739,
+          "cognitive_MAE": 0.7796585559844971,
+          "cognitive_R2": -2.2649765014648438e-06,
+          "physical_MSE": 1.002571940422058,
+          "physical_MAE": 0.8069327473640442,
+          "physical_R2": -0.00016045570373535156,
+          "imbalance_MSE": 1.9003407955169678,
+          "imbalance_MAE": 1.104882001876831,
+          "imbalance_R2": -0.00010573863983154297,
+          "macro_f1": 0.26957223567393057
+        },
+        "PersistenceBaseline": {
+          "cognitive_MSE": 0.46429669857025146,
+          "cognitive_MAE": 0.5371060371398926,
+          "cognitive_R2": 0.5163676738739014,
+          "physical_MSE": 0.446841299533844,
+          "physical_MAE": 0.5187046527862549,
+          "physical_R2": 0.5542334914207458,
+          "imbalance_MSE": 0.8244605660438538,
+          "imbalance_MAE": 0.7108257412910461,
+          "imbalance_R2": 0.5661053657531738,
+          "macro_f1": 0.5958972437444846
+        },
+        "LinearRegression": {
+          "cognitive_MSE": 0.3675670623779297,
+          "cognitive_MAE": 0.4693155288696289,
+          "cognitive_R2": 0.6171256303787231,
+          "physical_MSE": 0.3104740381240845,
+          "physical_MAE": 0.41513025760650635,
+          "physical_R2": 0.6902727484703064,
+          "imbalance_MSE": 0.6642704010009766,
+          "imbalance_MAE": 0.6253029704093933,
+          "imbalance_R2": 0.6504096984863281,
+          "macro_f1": 0.6909177671732464
+        },
+        "Ridge": {
+          "cognitive_MSE": 0.3666064739227295,
+          "cognitive_MAE": 0.4685327708721161,
+          "cognitive_R2": 0.6181262135505676,
+          "physical_MSE": 0.3107403814792633,
+          "physical_MAE": 0.41541460156440735,
+          "physical_R2": 0.6900070309638977,
+          "imbalance_MSE": 0.6638012528419495,
+          "imbalance_MAE": 0.6251657605171204,
+          "imbalance_R2": 0.6506566405296326,
+          "macro_f1": 0.6918871631925918
+        },
+        "GradientBoosting": {
+          "cognitive_MSE": 0.34226333153203853,
+          "cognitive_MAE": 0.445899066321753,
+          "cognitive_R2": 0.643483133828526,
+          "physical_MSE": 0.313855890626449,
+          "physical_MAE": 0.4246759285928478,
+          "physical_R2": 0.6868990191542469,
+          "imbalance_MSE": 0.6607462431147492,
+          "imbalance_MAE": 0.624685614620572,
+          "imbalance_R2": 0.652264401906288,
+          "macro_f1": 0.6844689921520964
+        },
+        "PlainMLP_param_matched": {
+          "cognitive_MSE": 0.33815962076187134,
+          "cognitive_MAE": 0.4498841067155202,
+          "cognitive_R2": 0.6477577487627665,
+          "physical_MSE": 0.31517868240674335,
+          "physical_MAE": 0.42297765612602234,
+          "physical_R2": 0.6855793992678324,
+          "imbalance_MSE": 0.6422286828358968,
+          "imbalance_MAE": 0.6169998049736023,
+          "imbalance_R2": 0.6620097756385803,
+          "macro_f1": 0.6941512834365026
+        },
+        "TPNN_shared_layers": {
+          "cognitive_MSE": 0.33807121713956195,
+          "cognitive_MAE": 0.45082998275756836,
+          "cognitive_R2": 0.6478498379389445,
+          "physical_MSE": 0.31660688916842145,
+          "physical_MAE": 0.42236360907554626,
+          "physical_R2": 0.6841546495755514,
+          "imbalance_MSE": 0.6429432034492493,
+          "imbalance_MAE": 0.6169964472452799,
+          "imbalance_R2": 0.6616337498029073,
+          "macro_f1": 0.6970333170793378
+        },
+        "TPNN_no_disparity_weight": {
+          "cognitive_MSE": 0.3384033441543579,
+          "cognitive_MAE": 0.4464362363020579,
+          "cognitive_R2": 0.6475038925806681,
+          "physical_MSE": 0.3085586031277974,
+          "physical_MAE": 0.4138608972231547,
+          "physical_R2": 0.6921835541725159,
+          "imbalance_MSE": 0.6402162710825602,
+          "imbalance_MAE": 0.6142229239145914,
+          "imbalance_R2": 0.6630688508351644,
+          "macro_f1": 0.7058285206775756
+        },
+        "TPNN": {
+          "cognitive_MSE": 0.33895210425059,
+          "cognitive_MAE": 0.4516269067923228,
+          "cognitive_R2": 0.6469322244326273,
+          "physical_MSE": 0.30974194407463074,
+          "physical_MAE": 0.419019490480423,
+          "physical_R2": 0.6910030444463094,
+          "imbalance_MSE": 0.6402068535486857,
+          "imbalance_MAE": 0.6152565081914266,
+          "imbalance_R2": 0.6630738178888956,
+          "macro_f1": 0.694635162888568
+        }
+      }
+    }
+  ],
+  "summary_across_folds": {
+    "MeanPredictor": {
+      "cognitive_MSE": {
+        "mean": 0.9983144283294678,
+        "sd": 0.074739150529818
+      },
+      "cognitive_MAE": {
+        "mean": 0.7966521263122559,
+        "sd": 0.02513134460563425
+      },
+      "cognitive_R2": {
+        "mean": -0.002990102767944336,
+        "sd": 0.004710213802869797
+      },
+      "physical_MSE": {
+        "mean": 0.9968537092208862,
+        "sd": 0.0405864813764625
+      },
+      "physical_MAE": {
+        "mean": 0.8065512299537658,
+        "sd": 0.01699090782874524
+      },
+      "physical_R2": {
+        "mean": -0.0005153894424438476,
+        "sd": 0.0005968059981237864
+      },
+      "imbalance_MSE": {
+        "mean": 1.8906872749328614,
+        "sd": 0.12280080384629681
+      },
+      "imbalance_MAE": {
+        "mean": 1.1002068758010863,
+        "sd": 0.028311745445416266
+      },
+      "imbalance_R2": {
+        "mean": -0.0028575897216796876,
+        "sd": 0.004004991859126481
+      },
+      "macro_f1": {
+        "mean": 0.2695070201720985,
+        "sd": 0.0037473878768300045
+      }
+    },
+    "PersistenceBaseline": {
+      "cognitive_MSE": {
+        "mean": 0.47726261615753174,
+        "sd": 0.028292842155924102
+      },
+      "cognitive_MAE": {
+        "mean": 0.539401364326477,
+        "sd": 0.014304889774440964
+      },
+      "cognitive_R2": {
+        "mean": 0.5199501276016235,
+        "sd": 0.012664219982192288
+      },
+      "physical_MSE": {
+        "mean": 0.46543853878974917,
+        "sd": 0.03253519427913649
+      },
+      "physical_MAE": {
+        "mean": 0.5229499101638794,
+        "sd": 0.013366570770078155
+      },
+      "physical_R2": {
+        "mean": 0.5330663442611694,
+        "sd": 0.020584886209942775
+      },
+      "imbalance_MSE": {
+        "mean": 0.8544570565223694,
+        "sd": 0.052839755674282084
+      },
+      "imbalance_MAE": {
+        "mean": 0.7210403203964233,
+        "sd": 0.01826991091558626
+      },
+      "imbalance_R2": {
+        "mean": 0.5465146064758301,
+        "sd": 0.013800933430051562
+      },
+      "macro_f1": {
+        "mean": 0.5855683363931424,
+        "sd": 0.009090371210090131
+      }
+    },
+    "LinearRegression": {
+      "cognitive_MSE": {
+        "mean": 0.37976353764534,
+        "sd": 0.016960554766429943
+      },
+      "cognitive_MAE": {
+        "mean": 0.47593533992767334,
+        "sd": 0.011707334217936096
+      },
+      "cognitive_R2": {
+        "mean": 0.6176086068153381,
+        "sd": 0.01630440449435638
+      },
+      "physical_MSE": {
+        "mean": 0.32529338598251345,
+        "sd": 0.021328625903696292
+      },
+      "physical_MAE": {
+        "mean": 0.4211297929286957,
+        "sd": 0.011571899154496232
+      },
+      "physical_R2": {
+        "mean": 0.6736685872077942,
+        "sd": 0.01174219509565818
+      },
+      "imbalance_MSE": {
+        "mean": 0.7064955949783325,
+        "sd": 0.04306820990974243
+      },
+      "imbalance_MAE": {
+        "mean": 0.6452579140663147,
+        "sd": 0.01671875265727063
+      },
+      "imbalance_R2": {
+        "mean": 0.6247494220733643,
+        "sd": 0.019439883455277945
+      },
+      "macro_f1": {
+        "mean": 0.6663920682841442,
+        "sd": 0.01803242947918447
+      }
+    },
+    "Ridge": {
+      "cognitive_MSE": {
+        "mean": 0.37864879369735716,
+        "sd": 0.017110817209766465
+      },
+      "cognitive_MAE": {
+        "mean": 0.4753247439861298,
+        "sd": 0.011731737925512216
+      },
+      "cognitive_R2": {
+        "mean": 0.6187512040138244,
+        "sd": 0.0158695101137287
+      },
+      "physical_MSE": {
+        "mean": 0.3248359203338623,
+        "sd": 0.021400369690927373
+      },
+      "physical_MAE": {
+        "mean": 0.4210498213768005,
+        "sd": 0.011642885460429048
+      },
+      "physical_R2": {
+        "mean": 0.6741362094879151,
+        "sd": 0.011618906379442942
+      },
+      "imbalance_MSE": {
+        "mean": 0.7043423771858215,
+        "sd": 0.04305340828646684
+      },
+      "imbalance_MAE": {
+        "mean": 0.6445162177085877,
+        "sd": 0.016583153731215425
+      },
+      "imbalance_R2": {
+        "mean": 0.6259038329124451,
+        "sd": 0.019190178760014
+      },
+      "macro_f1": {
+        "mean": 0.6659846198415649,
+        "sd": 0.019986806795933343
+      }
+    },
+    "GradientBoosting": {
+      "cognitive_MSE": {
+        "mean": 0.35038157908996814,
+        "sd": 0.02081965720297709
+      },
+      "cognitive_MAE": {
+        "mean": 0.45158755522027294,
+        "sd": 0.015331325181077732
+      },
+      "cognitive_R2": {
+        "mean": 0.6475504377397122,
+        "sd": 0.010158493816569756
+      },
+      "physical_MSE": {
+        "mean": 0.3247457317722995,
+        "sd": 0.02072120244908558
+      },
+      "physical_MAE": {
+        "mean": 0.42542104322076807,
+        "sd": 0.011126866724270523
+      },
+      "physical_R2": {
+        "mean": 0.6742093742392357,
+        "sd": 0.011209854638814234
+      },
+      "imbalance_MSE": {
+        "mean": 0.6877949241549256,
+        "sd": 0.0404343913691682
+      },
+      "imbalance_MAE": {
+        "mean": 0.6364076394394198,
+        "sd": 0.01602362836440203
+      },
+      "imbalance_R2": {
+        "mean": 0.6346656607206682,
+        "sd": 0.01840177125635464
+      },
+      "macro_f1": {
+        "mean": 0.6681075299832854,
+        "sd": 0.01642424735575973
+      }
+    },
+    "PlainMLP_param_matched": {
+      "cognitive_MSE": {
+        "mean": 0.34594966769218444,
+        "sd": 0.014538108304753694
+      },
+      "cognitive_MAE": {
+        "mean": 0.45239016016324357,
+        "sd": 0.010985382720952246
+      },
+      "cognitive_R2": {
+        "mean": 0.6515710512797038,
+        "sd": 0.01629671708180658
+      },
+      "physical_MSE": {
+        "mean": 0.33098195195198055,
+        "sd": 0.021788479319425937
+      },
+      "physical_MAE": {
+        "mean": 0.429702732960383,
+        "sd": 0.011332129939120725
+      },
+      "physical_R2": {
+        "mean": 0.6679162661234538,
+        "sd": 0.013561067849901983
+      },
+      "imbalance_MSE": {
+        "mean": 0.6708664496739705,
+        "sd": 0.03570137631693183
+      },
+      "imbalance_MAE": {
+        "mean": 0.6286052385965983,
+        "sd": 0.014414484372518065
+      },
+      "imbalance_R2": {
+        "mean": 0.6434171477953593,
+        "sd": 0.021367080123274724
+      },
+      "macro_f1": {
+        "mean": 0.6753228104229383,
+        "sd": 0.02049975035082221
+      }
+    },
+    "TPNN_shared_layers": {
+      "cognitive_MSE": {
+        "mean": 0.34607097903887435,
+        "sd": 0.014498371580740733
+      },
+      "cognitive_MAE": {
+        "mean": 0.4525551378726959,
+        "sd": 0.011287139431664074
+      },
+      "cognitive_R2": {
+        "mean": 0.6514354427655538,
+        "sd": 0.016617042454393063
+      },
+      "physical_MSE": {
+        "mean": 0.3309642513593038,
+        "sd": 0.02065544995774142
+      },
+      "physical_MAE": {
+        "mean": 0.43052124579747514,
+        "sd": 0.011749300076350732
+      },
+      "physical_R2": {
+        "mean": 0.6679294268290202,
+        "sd": 0.011845417042779798
+      },
+      "imbalance_MSE": {
+        "mean": 0.6739810665448507,
+        "sd": 0.035671160985887476
+      },
+      "imbalance_MAE": {
+        "mean": 0.6299093961715697,
+        "sd": 0.015138871655888135
+      },
+      "imbalance_R2": {
+        "mean": 0.641752831141154,
+        "sd": 0.021608079291294588
+      },
+      "macro_f1": {
+        "mean": 0.6741498657001055,
+        "sd": 0.021606177772258636
+      }
+    },
+    "TPNN_no_disparity_weight": {
+      "cognitive_MSE": {
+        "mean": 0.34420385956764216,
+        "sd": 0.012377735276714078
+      },
+      "cognitive_MAE": {
+        "mean": 0.44980968038241065,
+        "sd": 0.010757571940061848
+      },
+      "cognitive_R2": {
+        "mean": 0.6531907439231872,
+        "sd": 0.018113025130134366
+      },
+      "physical_MSE": {
+        "mean": 0.3264057755470276,
+        "sd": 0.02033042767359375
+      },
+      "physical_MAE": {
+        "mean": 0.42457637389500935,
+        "sd": 0.011002367825945868
+      },
+      "physical_R2": {
+        "mean": 0.6724579175313313,
+        "sd": 0.01309448277286862
+      },
+      "imbalance_MSE": {
+        "mean": 0.6732323845227559,
+        "sd": 0.036010189568531095
+      },
+      "imbalance_MAE": {
+        "mean": 0.6285713235537211,
+        "sd": 0.015445188524449574
+      },
+      "imbalance_R2": {
+        "mean": 0.6421511451403301,
+        "sd": 0.021748965185119075
+      },
+      "macro_f1": {
+        "mean": 0.6826498212376795,
+        "sd": 0.0224760499773097
+      }
+    },
+    "TPNN": {
+      "cognitive_MSE": {
+        "mean": 0.34938424825668335,
+        "sd": 0.01760070873210356
+      },
+      "cognitive_MAE": {
+        "mean": 0.4554203788439433,
+        "sd": 0.012867887113553215
+      },
+      "cognitive_R2": {
+        "mean": 0.648080281416575,
+        "sd": 0.019652182803420994
+      },
+      "physical_MSE": {
+        "mean": 0.3311008095741272,
+        "sd": 0.023568926078619132
+      },
+      "physical_MAE": {
+        "mean": 0.42929646770159396,
+        "sd": 0.012550669660352313
+      },
+      "physical_R2": {
+        "mean": 0.667798391977946,
+        "sd": 0.01611704414121975
+      },
+      "imbalance_MSE": {
+        "mean": 0.6822610576947531,
+        "sd": 0.04174568574034526
+      },
+      "imbalance_MAE": {
+        "mean": 0.6339707692464193,
+        "sd": 0.017776720684534234
+      },
+      "imbalance_R2": {
+        "mean": 0.637373157342275,
+        "sd": 0.024058364866852155
+      },
+      "macro_f1": {
+        "mean": 0.6731545297770254,
+        "sd": 0.02086745903332633
+      }
+    }
+  }
+}

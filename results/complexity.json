@@ -1,0 +1,114 @@
+{
+  "device": "cpu",
+  "gpu_name": null,
+  "torch_version": "2.14.1+cpu",
+  "tpnn_steady_inference_ms_per_1000": 0.9508983086932421,
+  "models": {
+    "MeanPredictor": {
+      "params": 3,
+      "macs_per_sample": null,
+      "flops_per_sample": null,
+      "mean_train_time_s": 0.0,
+      "mean_inference_ms_per_1000": 0.0
+    },
+    "PersistenceBaseline": {
+      "params": 5,
+      "macs_per_sample": null,
+      "flops_per_sample": null,
+      "mean_train_time_s": 0.007073879241943359,
+      "mean_inference_ms_per_1000": 0.43505245877295423
+    },
+    "LinearRegression": {
+      "params": 288,
+      "macs_per_sample": null,
+      "flops_per_sample": null,
+      "mean_train_time_s": 0.03044438362121582,
+      "mean_inference_ms_per_1000": 0.4244978461141222
+    },
+    "Ridge": {
+      "params": 288,
+      "macs_per_sample": null,
+      "flops_per_sample": null,
+      "mean_train_time_s": 0.09526443481445312,
+      "mean_inference_ms_per_1000": 0.4262328509347521
+    },
+    "GradientBoosting": {
+      "params": null,
+      "macs_per_sample": null,
+      "flops_per_sample": null,
+      "mean_train_time_s": 7.412907695770263,
+      "mean_inference_ms_per_1000": 93.14072645382855
+    },
+    "TPNN": {
+      "params": 5250,
+      "macs_per_sample": 5152,
+      "flops_per_sample": 10304,
+      "mean_train_time_s": 2.955693173408508,
+      "mean_inference_ms_per_1000": 1.0038593308429706
+    },
+    "TPNN_no_disparity_weight": {
+      "params": 12546,
+      "macs_per_sample": 12352,
+      "flops_per_sample": 24704,
+      "mean_train_time_s": 4.293666076660156,
+      "mean_inference_ms_per_1000": 1.42124365719251
+    },
+    "TPNN_shared_layers": {
+      "params": 33199,
+      "macs_per_sample": 32930,
+      "flops_per_sample": 65860,
+      "mean_train_time_s": 5.209776997566223,
+      "mean_inference_ms_per_1000": 2.2708321427344695
+    },
+    "PlainMLP_param_matched": {
+      "params": 33289,
+      "macs_per_sample": 33019,
+      "flops_per_sample": 66038,
+      "mean_train_time_s": 4.943341755867005,
+      "mean_inference_ms_per_1000": 2.2541905548299277
+    }
+  },
+  "shared_trunk_capacity_match": {
+    "method": "widened shared trunk (PATCH B M09); benchmark-pair comparison from run_info params/MACs/FLOPs",
+    "tpnn_params": 5250,
+    "shared_params": 33199,
+    "param_rel_err": 5.323619047619047,
+    "tpnn_macs_per_sample": 5152,
+    "shared_macs_per_sample": 32930,
+    "macs_rel_err": 5.391692546583851,
+    "tpnn_flops_per_sample": 10304,
+    "shared_flops_per_sample": 65860,
+    "within_5pct_params_and_macs": false,
+    "per_config_match_section5": {
+      "method": "PATCH B M09 per-config widening (matched_shared_width): shared hidden width solved per nominal (h1, h2) to match TPNN params and MACs/FLOPs; benchmark pair below is the tuned TPNN vs tuned SharedTPNN",
+      "setting": "standard",
+      "per_config_match": {
+        "shared_h1": 178,
+        "shared_h2": 89,
+        "shared_params": 33199,
+        "shared_macs_per_sample": 32930,
+        "shared_flops_per_sample": 65860,
+        "tpnn_params": 33282,
+        "tpnn_macs_per_sample": 32896,
+        "tpnn_flops_per_sample": 65792,
+        "param_rel_err": -0.002493840514392164,
+        "macs_rel_err": 0.0010335603112840467,
+        "max_rel_err": 0.002493840514392164,
+        "within_5pct": true
+      },
+      "benchmark_pair": {
+        "tpnn_params": 5250,
+        "shared_params": 33199,
+        "param_rel_err": 5.323619047619047,
+        "tpnn_macs_per_sample": 5152,
+        "shared_macs_per_sample": 32930,
+        "macs_rel_err": 5.391692546583851,
+        "tpnn_flops_per_sample": 10304,
+        "shared_flops_per_sample": 65860,
+        "flops_rel_err": 5.391692546583851,
+        "max_rel_err": 5.391692546583851,
+        "within_5pct": false
+      }
+    }
+  }
+}

@@ -1,0 +1,741 @@
+{
+  "setting": "standard",
+  "primary_inference": "School-cluster bootstrap (resampling held-out test school clusters with replacement on mean single-seed squared-error differences, never ensemble vs single-model) with 95% CI and Holm step-down correction across all comparisons.",
+  "secondary_inference": "Per-seed same-seed paired two-sided Wilcoxon signed-rank test with Holm correction. Power caveat: with 10 seeds the minimum attainable two-sided Wilcoxon p-value is ~0.002 (2^-9), and in QUICK_MODE (3 seeds) Wilcoxon cannot reach p < 0.05 (min p = 0.25).",
+  "bootstrap_iters": 20000,
+  "n_test_school_clusters": 144,
+  "n_comparisons": 24,
+  "holm_scope": "PUB M10: Holm is applied separately within this setting and within each inference family (cluster-bootstrap p-values; per-seed Wilcoxon p-values). It is NOT corrected across settings (standard/hard), across all targets/models combined, or across the extended analyses - the paper must state this scope.",
+  "test_reuse_note": "PUB M11: the same held-out test schools are evaluated in the standard + hard settings and in every extended analysis, so these are not independent confirmations.",
+  "comparisons": [
+    {
+      "tpnn_vs": "MeanPredictor",
+      "target": "cognitive",
+      "mse_tpnn_per_seed_mean": 0.3219448417425156,
+      "mse_other_per_seed_mean": 0.9865939021110535,
+      "mse_diff_per_seed_mean": -0.6646490603685379,
+      "mse_diff_per_seed_sd": 0.003584203424037483,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.7512107218742776,
+        -0.580122865356298
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "MeanPredictor",
+      "target": "physical",
+      "mse_tpnn_per_seed_mean": 0.3011486828327179,
+      "mse_other_per_seed_mean": 1.001904845237732,
+      "mse_diff_per_seed_mean": -0.700756162405014,
+      "mse_diff_per_seed_sd": 0.0036466243867664047,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.7664899045460504,
+        -0.6376754069777696
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "MeanPredictor",
+      "target": "imbalance",
+      "mse_tpnn_per_seed_mean": 0.6299295365810395,
+      "mse_other_per_seed_mean": 1.8709648847579956,
+      "mse_diff_per_seed_mean": -1.2410353481769563,
+      "mse_diff_per_seed_sd": 0.006246893838032524,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -1.3823805604735053,
+        -1.1079461144775897
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "PersistenceBaseline",
+      "target": "cognitive",
+      "mse_tpnn_per_seed_mean": 0.3219448417425156,
+      "mse_other_per_seed_mean": 0.46371662616729736,
+      "mse_diff_per_seed_mean": -0.1417717844247818,
+      "mse_diff_per_seed_sd": 0.0035842034240374833,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.17075526435012833,
+        -0.1141115395853824
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "PersistenceBaseline",
+      "target": "physical",
+      "mse_tpnn_per_seed_mean": 0.3011486828327179,
+      "mse_other_per_seed_mean": 0.430972158908844,
+      "mse_diff_per_seed_mean": -0.1298234760761261,
+      "mse_diff_per_seed_sd": 0.0036466243867664047,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.15792281476257883,
+        -0.1037483817245407
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "PersistenceBaseline",
+      "target": "imbalance",
+      "mse_tpnn_per_seed_mean": 0.6299295365810395,
+      "mse_other_per_seed_mean": 0.7813525795936584,
+      "mse_diff_per_seed_mean": -0.15142304301261902,
+      "mse_diff_per_seed_sd": 0.006246893838032524,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.19629444463634108,
+        -0.10766685621656402
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "LinearRegression",
+      "target": "cognitive",
+      "mse_tpnn_per_seed_mean": 0.3219448417425156,
+      "mse_other_per_seed_mean": 0.3538196384906769,
+      "mse_diff_per_seed_mean": -0.031874796748161315,
+      "mse_diff_per_seed_sd": 0.0035842034240374833,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.04736336012845484,
+        -0.01774793501028015
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "LinearRegression",
+      "target": "physical",
+      "mse_tpnn_per_seed_mean": 0.3011486828327179,
+      "mse_other_per_seed_mean": 0.29196974635124207,
+      "mse_diff_per_seed_mean": 0.00917893648147583,
+      "mse_diff_per_seed_sd": 0.0036466243867664047,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        0.0014605284371779284,
+        0.016777880274164204
+      ],
+      "p_cluster_boot": 0.02199890005499725,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.2199890005499725,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "LinearRegression",
+      "target": "imbalance",
+      "mse_tpnn_per_seed_mean": 0.6299295365810395,
+      "mse_other_per_seed_mean": 0.6431161761283875,
+      "mse_diff_per_seed_mean": -0.013186639547348023,
+      "mse_diff_per_seed_sd": 0.006246893838032524,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.0355942623304004,
+        0.00824537063680488
+      ],
+      "p_cluster_boot": 0.22998850057497125,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 1.0,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "Ridge",
+      "target": "cognitive",
+      "mse_tpnn_per_seed_mean": 0.3219448417425156,
+      "mse_other_per_seed_mean": 0.3484477400779724,
+      "mse_diff_per_seed_mean": -0.026502898335456847,
+      "mse_diff_per_seed_sd": 0.0035842034240374833,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.03898894142683905,
+        -0.014329409355691923
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "Ridge",
+      "target": "physical",
+      "mse_tpnn_per_seed_mean": 0.3011486828327179,
+      "mse_other_per_seed_mean": 0.2915549874305725,
+      "mse_diff_per_seed_mean": 0.009593695402145386,
+      "mse_diff_per_seed_sd": 0.0036466243867664047,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        0.0022460519443058997,
+        0.01682234974674507
+      ],
+      "p_cluster_boot": 0.010599470026498675,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.11659417029148542,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "Ridge",
+      "target": "imbalance",
+      "mse_tpnn_per_seed_mean": 0.6299295365810395,
+      "mse_other_per_seed_mean": 0.6406052112579346,
+      "mse_diff_per_seed_mean": -0.010675674676895142,
+      "mse_diff_per_seed_sd": 0.006246893838032524,
+      "p_seed_wilcoxon": 0.00390625,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.03185237751042403,
+        0.009630640292358765
+      ],
+      "p_cluster_boot": 0.3058847057647118,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 1.0,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "GradientBoosting",
+      "target": "cognitive",
+      "mse_tpnn_per_seed_mean": 0.3219448417425156,
+      "mse_other_per_seed_mean": 0.3152681361361582,
+      "mse_diff_per_seed_mean": 0.006676705606357375,
+      "mse_diff_per_seed_sd": 0.004573385185424069,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.005048649850782031,
+        0.01911719996108624
+      ],
+      "p_cluster_boot": 0.2765861706914654,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 1.0,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "GradientBoosting",
+      "target": "physical",
+      "mse_tpnn_per_seed_mean": 0.3011486828327179,
+      "mse_other_per_seed_mean": 0.3019797750575311,
+      "mse_diff_per_seed_mean": -0.0008310922248132069,
+      "mse_diff_per_seed_sd": 0.004247394872510285,
+      "p_seed_wilcoxon": 0.625,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.008486835902119854,
+        0.006727277005378402
+      ],
+      "p_cluster_boot": 0.8268586570671467,
+      "p_seed_holm": 1.0,
+      "significant_seed_0.05_holm": false,
+      "p_cluster_boot_holm": 1.0,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "GradientBoosting",
+      "target": "imbalance",
+      "mse_tpnn_per_seed_mean": 0.6299295365810395,
+      "mse_other_per_seed_mean": 0.6335497855759986,
+      "mse_diff_per_seed_mean": -0.0036202489949591853,
+      "mse_diff_per_seed_sd": 0.006419307460873361,
+      "p_seed_wilcoxon": 0.10546875,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.021969770547555445,
+        0.014856247036710105
+      ],
+      "p_cluster_boot": 0.7082645867706615,
+      "p_seed_holm": 0.421875,
+      "significant_seed_0.05_holm": false,
+      "p_cluster_boot_holm": 1.0,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "TPNN_no_disparity_weight",
+      "target": "cognitive",
+      "mse_tpnn_per_seed_mean": 0.3219448417425156,
+      "mse_other_per_seed_mean": 0.309236553311348,
+      "mse_diff_per_seed_mean": 0.012708288431167603,
+      "mse_diff_per_seed_sd": 0.0026115338573880404,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        0.00650543875620884,
+        0.0190038977761783
+      ],
+      "p_cluster_boot": 9.99950002499875e-05,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.0023998800059997,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "TPNN_no_disparity_weight",
+      "target": "physical",
+      "mse_tpnn_per_seed_mean": 0.3011486828327179,
+      "mse_other_per_seed_mean": 0.2957319110631943,
+      "mse_diff_per_seed_mean": 0.005416771769523621,
+      "mse_diff_per_seed_sd": 0.0036893365321055177,
+      "p_seed_wilcoxon": 0.00390625,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        0.0026109823376002663,
+        0.008263656716634798
+      ],
+      "p_cluster_boot": 0.000199990000499975,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.002999850007499625,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "TPNN_no_disparity_weight",
+      "target": "imbalance",
+      "mse_tpnn_per_seed_mean": 0.6299295365810395,
+      "mse_other_per_seed_mean": 0.6154793798923492,
+      "mse_diff_per_seed_mean": 0.014450156688690185,
+      "mse_diff_per_seed_sd": 0.007473734443353376,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        0.006139934430672054,
+        0.022749568452716067
+      ],
+      "p_cluster_boot": 0.0006999650017499125,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.009799510024498775,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "TPNN_shared_layers",
+      "target": "cognitive",
+      "mse_tpnn_per_seed_mean": 0.3219448417425156,
+      "mse_other_per_seed_mean": 0.31404292285442353,
+      "mse_diff_per_seed_mean": 0.007901918888092042,
+      "mse_diff_per_seed_sd": 0.005234053344839236,
+      "p_seed_wilcoxon": 0.001953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        0.0023538812401317603,
+        0.013619307150167185
+      ],
+      "p_cluster_boot": 0.00439978001099945,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.052797360131993404,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "TPNN_shared_layers",
+      "target": "physical",
+      "mse_tpnn_per_seed_mean": 0.3011486828327179,
+      "mse_other_per_seed_mean": 0.3012472093105316,
+      "mse_diff_per_seed_mean": -9.85264778137207e-05,
+      "mse_diff_per_seed_sd": 0.004084195688864269,
+      "p_seed_wilcoxon": 0.921875,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.004612035908996644,
+        0.004500424831714403
+      ],
+      "p_cluster_boot": 0.9485525723713815,
+      "p_seed_holm": 1.0,
+      "significant_seed_0.05_holm": false,
+      "p_cluster_boot_holm": 1.0,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "TPNN_shared_layers",
+      "target": "imbalance",
+      "mse_tpnn_per_seed_mean": 0.6299295365810395,
+      "mse_other_per_seed_mean": 0.621835732460022,
+      "mse_diff_per_seed_mean": 0.008093804121017456,
+      "mse_diff_per_seed_sd": 0.007889181195779168,
+      "p_seed_wilcoxon": 0.013671875,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.0004897468728451799,
+        0.016075621861354764
+      ],
+      "p_cluster_boot": 0.06269686515674217,
+      "p_seed_holm": 0.08203125,
+      "significant_seed_0.05_holm": false,
+      "p_cluster_boot_holm": 0.5642717864106794,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "PlainMLP_param_matched",
+      "target": "cognitive",
+      "mse_tpnn_per_seed_mean": 0.3219448417425156,
+      "mse_other_per_seed_mean": 0.31214952766895293,
+      "mse_diff_per_seed_mean": 0.009795314073562622,
+      "mse_diff_per_seed_sd": 0.005426237648091653,
+      "p_seed_wilcoxon": 0.00390625,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        0.003867506826138489,
+        0.015972792413568585
+      ],
+      "p_cluster_boot": 0.0012999350032498376,
+      "p_seed_holm": 0.046875,
+      "significant_seed_0.05_holm": true,
+      "p_cluster_boot_holm": 0.016899155042247888,
+      "significant_cluster_boot_0.05_holm": true
+    },
+    {
+      "tpnn_vs": "PlainMLP_param_matched",
+      "target": "physical",
+      "mse_tpnn_per_seed_mean": 0.3011486828327179,
+      "mse_other_per_seed_mean": 0.30175416767597196,
+      "mse_diff_per_seed_mean": -0.0006054848432540894,
+      "mse_diff_per_seed_sd": 0.0037946583155967196,
+      "p_seed_wilcoxon": 0.6953125,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.005461498780847375,
+        0.004153902574069228
+      ],
+      "p_cluster_boot": 0.7941602919854007,
+      "p_seed_holm": 1.0,
+      "significant_seed_0.05_holm": false,
+      "p_cluster_boot_holm": 1.0,
+      "significant_cluster_boot_0.05_holm": false
+    },
+    {
+      "tpnn_vs": "PlainMLP_param_matched",
+      "target": "imbalance",
+      "mse_tpnn_per_seed_mean": 0.6299295365810395,
+      "mse_other_per_seed_mean": 0.6221153140068054,
+      "mse_diff_per_seed_mean": 0.007814222574234008,
+      "mse_diff_per_seed_sd": 0.009675915591608944,
+      "p_seed_wilcoxon": 0.037109375,
+      "n_test_school_clusters": 144,
+      "cluster_bootstrap_ci95": [
+        -0.0010362809251124984,
+        0.016213663616031833
+      ],
+      "p_cluster_boot": 0.08189590520473976,
+      "p_seed_holm": 0.185546875,
+      "significant_seed_0.05_holm": false,
+      "p_cluster_boot_holm": 0.6551672416379181,
+      "significant_cluster_boot_0.05_holm": false
+    }
+  ],
+  "holm_all": {
+    "file": "holm_all.json",
+    "n_family_comparisons": 138,
+    "n_significant_cluster_boot_0.05_holm_all": 51,
+    "n_significant_seed_0.05_holm_all": 0,
+    "scope": "Patch C (M10): whole-family Holm across ALL comparisons in standard + hard + horizon (UpTo_W4_1stGrade, UpTo_W7_3rdGrade) + gain + extra-physical, separately per inference family (cluster-bootstrap; per-seed Wilcoxon). The K_W1_W2 horizon entry is excluded because it reuses stats.json verbatim (double-counting). The per-setting Holm in stats*.json remains the primary inference; this is a stricter sensitivity.",
+    "comparisons": [
+      {
+        "source": "standard",
+        "tpnn_vs": "MeanPredictor",
+        "target": "cognitive",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "MeanPredictor",
+        "target": "physical",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "MeanPredictor",
+        "target": "imbalance",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "PersistenceBaseline",
+        "target": "cognitive",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "PersistenceBaseline",
+        "target": "physical",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "PersistenceBaseline",
+        "target": "imbalance",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "LinearRegression",
+        "target": "cognitive",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "LinearRegression",
+        "target": "physical",
+        "p_cluster_boot": 0.02199890005499725,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "LinearRegression",
+        "target": "imbalance",
+        "p_cluster_boot": 0.22998850057497125,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "Ridge",
+        "target": "cognitive",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "Ridge",
+        "target": "physical",
+        "p_cluster_boot": 0.010599470026498675,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.7737613119344032,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "Ridge",
+        "target": "imbalance",
+        "p_cluster_boot": 0.3058847057647118,
+        "p_seed_wilcoxon": 0.00390625,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "GradientBoosting",
+        "target": "cognitive",
+        "p_cluster_boot": 0.2765861706914654,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "GradientBoosting",
+        "target": "physical",
+        "p_cluster_boot": 0.8268586570671467,
+        "p_seed_wilcoxon": 0.625,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 1.0,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "GradientBoosting",
+        "target": "imbalance",
+        "p_cluster_boot": 0.7082645867706615,
+        "p_seed_wilcoxon": 0.10546875,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 1.0,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "TPNN_no_disparity_weight",
+        "target": "cognitive",
+        "p_cluster_boot": 9.99950002499875e-05,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.013799310034498274,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "TPNN_no_disparity_weight",
+        "target": "physical",
+        "p_cluster_boot": 0.000199990000499975,
+        "p_seed_wilcoxon": 0.00390625,
+        "p_cluster_boot_holm_all": 0.0191990400479976,
+        "significant_cluster_boot_0.05_holm_all": true,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "TPNN_no_disparity_weight",
+        "target": "imbalance",
+        "p_cluster_boot": 0.0006999650017499125,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.06089695515224239,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "TPNN_shared_layers",
+        "target": "cognitive",
+        "p_cluster_boot": 0.00439978001099945,
+        "p_seed_wilcoxon": 0.001953125,
+        "p_cluster_boot_holm_all": 0.33438328083595825,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "TPNN_shared_layers",
+        "target": "physical",
+        "p_cluster_boot": 0.9485525723713815,
+        "p_seed_wilcoxon": 0.921875,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 1.0,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "TPNN_shared_layers",
+        "target": "imbalance",
+        "p_cluster_boot": 0.06269686515674217,
+        "p_seed_wilcoxon": 0.013671875,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.6015625,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "PlainMLP_param_matched",
+        "target": "cognitive",
+        "p_cluster_boot": 0.0012999350032498376,
+        "p_seed_wilcoxon": 0.00390625,
+        "p_cluster_boot_holm_all": 0.10919454027298636,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 0.26953125,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "PlainMLP_param_matched",
+        "target": "physical",
+        "p_cluster_boot": 0.7941602919854007,
+        "p_seed_wilcoxon": 0.6953125,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 1.0,
+        "significant_seed_0.05_holm_all": false
+      },
+      {
+        "source": "standard",
+        "tpnn_vs": "PlainMLP_param_matched",
+        "target": "imbalance",
+        "p_cluster_boot": 0.08189590520473976,
+        "p_seed_wilcoxon": 0.037109375,
+        "p_cluster_boot_holm_all": 1.0,
+        "significant_cluster_boot_0.05_holm_all": false,
+        "p_seed_holm_all": 1.0,
+        "significant_seed_0.05_holm_all": false
+      }
+    ]
+  }
+}

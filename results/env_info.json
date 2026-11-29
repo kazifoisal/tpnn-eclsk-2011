@@ -1,0 +1,268 @@
+{
+  "notebook_version": "2026-11-29 (PUB v2 FULL run: merged patches A+B+C+D, 105 changes + Cell 13 vectorised fix, 49 cells; QUICK_MODE=False, 10 seeds)",
+  "code_version": "2026-11-29 (PUB v2 FULL run: merged patches A+B+C+D, 105 changes + Cell 13 vectorised fix, 49 cells; QUICK_MODE=False, 10 seeds)",
+  "cfg_fingerprint": "c5ffc44ae2eea5c889ffe4e0e2aab893a95f0f8e33207f1119e9b4e3255dab90",
+  "in_colab": false,
+  "base_dir": "/content/TPNN_colab_run",
+  "quick_mode": false,
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "device": "cpu",
+  "cuda_available": false,
+  "gpu_name": null,
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "config": {
+    "split_seed": 2011,
+    "seed_list": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "split_fracs": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "missing_codes": [
+      -1,
+      -7,
+      -8,
+      -9
+    ],
+    "other_codebook_codes": [
+      -2,
+      -3,
+      -4,
+      -5,
+      -6,
+      -11
+    ],
+    "signed_continuous": [
+      "X12SESL",
+      "X4SESL_I"
+    ],
+    "target_wave": 9,
+    "id_vars": [
+      "CHILDID",
+      "PSUID",
+      "S1_ID",
+      "S2_ID",
+      "S3_ID",
+      "S4_ID",
+      "S5_ID",
+      "S6_ID",
+      "S7_ID",
+      "S8_ID",
+      "S9_ID",
+      "TWIN_ID"
+    ],
+    "survey_weight_candidate": "W9C19P_20",
+    "target_raw_vars": [
+      "X9RSCALK5",
+      "X9MSCALK5",
+      "X9HEIGHT",
+      "X9WEIGHT",
+      "X9BMI",
+      "X9AGE"
+    ],
+    "cognitive_inputs": [
+      "X1RSCALK5",
+      "X2RSCALK5",
+      "X1MSCALK5",
+      "X2MSCALK5",
+      "X2SSCALK5",
+      "X1NRWABL",
+      "X2NRWABL",
+      "X1DCCSTOT",
+      "X2DCCSTOT",
+      "X1TCHAPP",
+      "X2TCHAPP",
+      "X1TCHCON",
+      "X2TCHCON",
+      "X1TCHPER",
+      "X2TCHPER",
+      "X1TCHEXT",
+      "X2TCHEXT",
+      "X1TCHINT",
+      "X2TCHINT",
+      "X1PRNAPP",
+      "X2PRNAPP",
+      "X1PRNCON",
+      "X2PRNCON"
+    ],
+    "physical_inputs": [
+      "X1HEIGHT",
+      "X2HEIGHT",
+      "X1WEIGHT",
+      "X2WEIGHT",
+      "X1BMI",
+      "X2BMI",
+      "BIRTHWEIGHT_G",
+      "P1HSCALE"
+    ],
+    "physical_raw_helpers": [
+      "P1BRTWGT",
+      "P1WEIGHP",
+      "P1WEIGHO",
+      "P1WEIGHG"
+    ],
+    "shared_inputs": [
+      "X1KAGE_R",
+      "X2KAGE_R",
+      "X_CHSEX_R",
+      "X12SESL",
+      "X12PAR1ED_I",
+      "X2POVTY",
+      "X1HTOTAL",
+      "X1PUBPRI"
+    ],
+    "categorical_inputs": [
+      "X_RACETH_R",
+      "X12LANGST",
+      "X1LOCALE"
+    ],
+    "hard_drop_inputs": [
+      "X1RSCALK5",
+      "X2RSCALK5",
+      "X1MSCALK5",
+      "X2MSCALK5",
+      "X2SSCALK5",
+      "X1HEIGHT",
+      "X2HEIGHT",
+      "X1WEIGHT",
+      "X2WEIGHT",
+      "X1BMI",
+      "X2BMI"
+    ],
+    "leakage_abs_r_max": 0.95,
+    "ols_determinism_r2_max": 0.99,
+    "tier_threshold_sd": 1.0,
+    "tuning_budget_configs": 12,
+    "max_epochs": 300,
+    "early_stopping_patience": 20,
+    "tiny_overfit_steps": 3000,
+    "batch_size": 256,
+    "disparity_weight": 2.0,
+    "disparity_weight_list": [
+      0,
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "disparity_weight_grid": [
+      0,
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "primary_outcome": {
+      "comparison": "TPNN vs PersistenceBaseline and vs HistGradientBoosting",
+      "target": "imbalance MSE on the held-out test schools",
+      "inference": "school-cluster bootstrap 95% CI + Holm (primary); per-seed Wilcoxon + Holm (secondary)",
+      "secondary_targets": [
+        "cognitive MSE",
+        "physical MSE",
+        "tier macro-F1"
+      ]
+    },
+    "selection_criterion": "MSE_cog + MSE_phy on validation (primary); MSE_cog + MSE_phy + MSE_imb kept as secondary",
+    "resume": false,
+    "train_size_seeds": [
+      0,
+      1,
+      2
+    ],
+    "bootstrap_iters": 20000,
+    "extra_physical_inputs": [
+      "P2COORD",
+      "P21STSTP",
+      "P2ACTIVE",
+      "P2RAPID",
+      "P2HSCALE",
+      "P1PREMAT",
+      "P1BRSFED",
+      "X2DISABL",
+      "P2DOCTOR",
+      "P1EARINF"
+    ],
+    "wave4_cognitive_inputs": [
+      "X4RSCALK5",
+      "X4MSCALK5",
+      "X4SSCALK5",
+      "X4NRWABL",
+      "X4DCCSTOT",
+      "X4TCHAPP",
+      "X4TCHCON",
+      "X4TCHPER",
+      "X4TCHEXT",
+      "X4TCHINT",
+      "X4PRNAPP",
+      "X4PRNCON"
+    ],
+    "wave4_physical_inputs": [
+      "X4HEIGHT",
+      "X4WEIGHT",
+      "X4BMI",
+      "P4HSCALE",
+      "P4COORD"
+    ],
+    "wave4_shared_inputs": [
+      "X4AGE",
+      "X4SESL_I",
+      "X4PAR1ED_I",
+      "X4POVTY_I",
+      "X4HTOTAL",
+      "X4PUBPRI"
+    ],
+    "wave7_cognitive_inputs": [
+      "X7RSCALK5",
+      "X7MSCALK5",
+      "X7SSCALK5",
+      "X7NRWABL",
+      "X7DCCSSCR",
+      "X7TCHAPP",
+      "X7TCHCON",
+      "X7TCHPER",
+      "X7TCHEXT",
+      "X7TCHINT"
+    ],
+    "wave7_physical_inputs": [
+      "X7HEIGHT",
+      "X7WEIGHT",
+      "X7BMI",
+      "P7HSCALE",
+      "P7COORD"
+    ],
+    "wave7_shared_inputs": [
+      "X7AGE",
+      "X7PAR1ED_I",
+      "X7POVTY_I",
+      "X7HTOTAL",
+      "X7PUBPRI"
+    ],
+    "cv_folds": 5,
+    "cv_seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "git_commit": "not-a-git-repo"
+}

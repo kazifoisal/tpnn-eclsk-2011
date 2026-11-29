@@ -1,0 +1,469 @@
+{
+  "n_raw_records": 18174,
+  "childid_unique": true,
+  "recoded_special_codes": {
+    "X9RSCALK5": {
+      "-9": 18
+    },
+    "X9MSCALK5": {
+      "-9": 19
+    },
+    "X9HEIGHT": {
+      "-9": 223,
+      "-7": 116
+    },
+    "X9WEIGHT": {
+      "-9": 312,
+      "-7": 127
+    },
+    "X9BMI": {
+      "-9": 462
+    },
+    "X9AGE": {
+      "-9": 1
+    },
+    "X1RSCALK5": {
+      "-9": 115
+    },
+    "X2RSCALK5": {
+      "-9": 29
+    },
+    "X1MSCALK5": {
+      "-9": 189
+    },
+    "X2MSCALK5": {
+      "-9": 72
+    },
+    "X2SSCALK5": {
+      "-9": 279
+    },
+    "X1NRWABL": {
+      "-9": 186
+    },
+    "X2NRWABL": {
+      "-9": 68
+    },
+    "X1DCCSTOT": {
+      "-9": 180
+    },
+    "X2DCCSTOT": {
+      "-9": 66
+    },
+    "X1TCHAPP": {
+      "-9": 96
+    },
+    "X2TCHAPP": {
+      "-9": 55
+    },
+    "X1TCHCON": {
+      "-9": 1316
+    },
+    "X2TCHCON": {
+      "-9": 237
+    },
+    "X1TCHPER": {
+      "-9": 1158
+    },
+    "X2TCHPER": {
+      "-9": 234
+    },
+    "X1TCHEXT": {
+      "-9": 481
+    },
+    "X2TCHEXT": {
+      "-9": 130
+    },
+    "X1TCHINT": {
+      "-9": 627
+    },
+    "X2TCHINT": {
+      "-9": 168
+    },
+    "X1PRNAPP": {
+      "-9": 179
+    },
+    "X2PRNAPP": {
+      "-9": 370
+    },
+    "X1PRNCON": {
+      "-9": 194
+    },
+    "X2PRNCON": {
+      "-9": 357
+    },
+    "X1KAGE_R": {
+      "-9": 9
+    },
+    "X2KAGE_R": {
+      "-9": 17
+    },
+    "X_CHSEX_R": {
+      "-9": 39
+    },
+    "X12SESL": {
+      "-9": 83,
+      "-1": 28
+    },
+    "X12PAR1ED_I": {
+      "-9": 83
+    },
+    "X2POVTY": {
+      "-9": 84
+    },
+    "X_RACETH_R": {
+      "-9": 43
+    },
+    "X12LANGST": {
+      "-9": 43
+    },
+    "X1LOCALE": {
+      "-9": 257
+    },
+    "P1BRTWGT": {
+      "-8": 198,
+      "-9": 107,
+      "-7": 12
+    },
+    "P1WEIGHP": {
+      "-1": 281,
+      "-8": 178,
+      "-9": 110,
+      "-7": 2
+    },
+    "P1WEIGHO": {
+      "-8": 505,
+      "-1": 281,
+      "-9": 110,
+      "-7": 2
+    },
+    "P1WEIGHG": {
+      "-1": 13215,
+      "-9": 112,
+      "-8": 5
+    },
+    "X1HEIGHT": {
+      "-8": 33,
+      "-9": 31,
+      "-7": 10
+    },
+    "X2HEIGHT": {
+      "-8": 30,
+      "-7": 6,
+      "-9": 2
+    },
+    "X1WEIGHT": {
+      "-8": 39,
+      "-9": 31,
+      "-7": 11
+    },
+    "X2WEIGHT": {
+      "-8": 44,
+      "-7": 6,
+      "-9": 1
+    },
+    "X1BMI": {
+      "-9": 82
+    },
+    "X2BMI": {
+      "-9": 53
+    },
+    "P1HSCALE": {
+      "-9": 129,
+      "-7": 13,
+      "-8": 7
+    },
+    "P2COORD": {
+      "-9": 551,
+      "-8": 38,
+      "-7": 11
+    },
+    "P21STSTP": {
+      "-9": 493,
+      "-8": 285,
+      "-7": 11
+    },
+    "P2ACTIVE": {
+      "-9": 554,
+      "-8": 34,
+      "-7": 14
+    },
+    "P2RAPID": {
+      "-9": 515,
+      "-8": 198,
+      "-7": 10
+    },
+    "P2HSCALE": {
+      "-9": 578,
+      "-7": 12,
+      "-8": 6
+    },
+    "P1PREMAT": {
+      "-8": 176,
+      "-9": 113,
+      "-7": 15
+    },
+    "P1BRSFED": {
+      "-9": 115,
+      "-8": 113,
+      "-7": 14
+    },
+    "X2DISABL": {
+      "-9": 572
+    },
+    "P2DOCTOR": {
+      "-9": 498,
+      "-8": 33,
+      "-7": 8
+    },
+    "P1EARINF": {
+      "-9": 120,
+      "-8": 90,
+      "-7": 12
+    },
+    "X4RSCALK5": {
+      "-9": 17
+    },
+    "X4MSCALK5": {
+      "-9": 29
+    },
+    "X4SSCALK5": {
+      "-9": 60
+    },
+    "X4NRWABL": {
+      "-9": 25
+    },
+    "X4DCCSTOT": {
+      "-9": 23
+    },
+    "X4TCHAPP": {
+      "-9": 38
+    },
+    "X4TCHCON": {
+      "-9": 285
+    },
+    "X4TCHPER": {
+      "-9": 199
+    },
+    "X4TCHEXT": {
+      "-9": 89
+    },
+    "X4TCHINT": {
+      "-9": 181
+    },
+    "X4PRNAPP": {
+      "-9": 398
+    },
+    "X4PRNCON": {
+      "-9": 397
+    },
+    "X4HEIGHT": {
+      "-9": 40,
+      "-7": 3
+    },
+    "X4WEIGHT": {
+      "-9": 68,
+      "-7": 2
+    },
+    "X4BMI": {
+      "-9": 71
+    },
+    "P4HSCALE": {
+      "-9": 598,
+      "-8": 5,
+      "-7": 4
+    },
+    "P4COORD": {
+      "-9": 571,
+      "-8": 24,
+      "-7": 5
+    },
+    "X4AGE": {
+      "-9": 5
+    },
+    "X4SESL_I": {
+      "-1": 14
+    },
+    "X4PUBPRI": {
+      "-9": 346,
+      "-1": 30
+    },
+    "X7RSCALK5": {
+      "-9": 30
+    },
+    "X7MSCALK5": {
+      "-9": 30
+    },
+    "X7SSCALK5": {
+      "-9": 40
+    },
+    "X7NRWABL": {
+      "-9": 19
+    },
+    "X7DCCSSCR": {
+      "-4": 92,
+      "-9": 60
+    },
+    "X7TCHAPP": {
+      "-9": 29
+    },
+    "X7TCHCON": {
+      "-9": 206
+    },
+    "X7TCHPER": {
+      "-9": 174
+    },
+    "X7TCHEXT": {
+      "-9": 44
+    },
+    "X7TCHINT": {
+      "-9": 112
+    },
+    "X7HEIGHT": {
+      "-9": 164,
+      "-7": 10
+    },
+    "X7WEIGHT": {
+      "-9": 225,
+      "-7": 15
+    },
+    "X7BMI": {
+      "-9": 253
+    },
+    "P7HSCALE": {
+      "-9": 574,
+      "-7": 5,
+      "-8": 1
+    },
+    "P7COORD": {
+      "-9": 546,
+      "-8": 21,
+      "-7": 5
+    },
+    "X7AGE": {
+      "-9": 3
+    },
+    "X7PUBPRI": {
+      "-9": 538,
+      "-1": 51
+    }
+  },
+  "cdc_biv_height_set_missing": 0,
+  "cdc_biv_modified_z_n": 0,
+  "cdc_biv_lms_z_n": 0,
+  "cdc_biv_flagged_by_reason": {
+    "modified_only": 0,
+    "lms_only": 0,
+    "both": 0
+  },
+  "haz_sensitivity_modified_available": true,
+  "biv_sensitivity": {
+    "primary_modified_z_-5_+4": 0,
+    "lms_z_-5_+3": 40,
+    "lms_z_-5_+4": 0,
+    "no_removal_flagged": 0,
+    "no_removal_would_flag_primary_n": 0,
+    "n_children_scored": 18174,
+    "note": "Counts only - the primary BIV rule is NOT changed. LMS-z +3/+4 use the same -5 lower bound as the primary rule and vary only the upper bound; no-removal flags nobody and retains every child the primary rule would have set missing."
+  },
+  "n_with_all_targets": 11074,
+  "exact_duplicate_rows_removed": 0,
+  "duplicate_inputs_only": 0,
+  "n_analysis": 11074,
+  "twin_ids_grouped": 25,
+  "twin_id_available": true,
+  "twin_pairs_grouped": 25,
+  "twin_ids_not_in_analytic_sample": 1,
+  "ignored_nces_9xxx_school_placeholders": 23,
+  "ignored_placeholder_distinct_ids": [
+    "9100",
+    "9995",
+    "9997"
+  ],
+  "ignored_placeholder_distinct_n": 3,
+  "union_find_components": 891,
+  "union_find_largest_component_children": 40,
+  "grouping_used": "union_find(S1_ID, S2_ID; excluding NCES placeholders 9000-9999)",
+  "sensitivity_components_with_S9": 497,
+  "sensitivity_largest_with_S9": 407,
+  "sensitivity_components_without_S9": 891,
+  "sensitivity_largest_without_S9": 40,
+  "siblings_not_grouped": true,
+  "twins_grouped": true,
+  "split_sizes": {
+    "train": 7752,
+    "val": 1673,
+    "test": 1649
+  },
+  "split_groups": {
+    "train": 616,
+    "test": 144,
+    "val": 131
+  },
+  "split_pcts": {
+    "train": 70.00180603214737,
+    "val": 15.107458912768648,
+    "test": 14.890735055083981
+  },
+  "split_id_overlaps": {
+    "CHILDID": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "S1_ID": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "S2_ID": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "s9_overlap_diagnostic": {
+    "train_val": 100,
+    "train_test": 117,
+    "val_test": 22,
+    "note": "Diagnostic only, NOT asserted: S9 is not in the primary (S1/S2-only) grouping, so S9 overlap across splits is expected by design."
+  },
+  "component_size_distribution": {
+    "n_components": 891,
+    "median": 13.0,
+    "p90": 19.0,
+    "max": 40,
+    "n_components_gt_50": 0,
+    "n_components_gt_100": 0,
+    "mean": 12.428731762065095
+  },
+  "survey_weight_candidate": "W9C19P_20",
+  "survey_weight_available_in_dct": true,
+  "survey_weight_label": "W9 (C1C2C9)(P1_P2) FS WGT",
+  "survey_weight_label_is_weight": true,
+  "survey_weight_in_analytic_sample": true,
+  "psuid_available_in_dct": true,
+  "psuid_in_analytic_sample": true,
+  "x12_nces_imputed": {
+    "X12SESL": {
+      "present_in_df_ana": true,
+      "name_has_imputed_suffix_I": false,
+      "dct_label": "X12 CONTINUOUS SES MEASURE",
+      "dct_label_mentions_imput": false
+    },
+    "X12PAR1ED_I": {
+      "present_in_df_ana": true,
+      "name_has_imputed_suffix_I": true,
+      "dct_label": "X12 PARENT 1 EDUCATION LEVEL (IMPUTED)",
+      "dct_label_mentions_imput": true
+    },
+    "X12LANGST": {
+      "present_in_df_ana": true,
+      "name_has_imputed_suffix_I": false,
+      "dct_label": "X12 HOME LANGUAGE OF CHILD",
+      "dct_label_mentions_imput": false
+    }
+  },
+  "x12_imputed_vars": [
+    "X12PAR1ED_I"
+  ]
+}

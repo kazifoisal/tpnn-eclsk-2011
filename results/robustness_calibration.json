@@ -1,0 +1,672 @@
+{
+  "conformal_imbalance": {
+    "method": "split-conformal on validation residuals (TPNN seed-0)",
+    "halfwidth_q90": 1.288375735282898,
+    "halfwidth_q95": 1.5400729179382324,
+    "val_residual_sd": 0.8212071657180786,
+    "platt_isotonic_note": "PATCH B M16: Platt (primary) and isotonic calibrators ARE fitted in this cell on VALIDATION only (see tier_calibration in robustness_calibration.json); the Gaussian probabilities are diagnostic-only. The split-conformal interval below is unchanged from PUB v1."
+  },
+  "tier_calibration": {
+    "method": "Platt primary (LogisticRegression on validation TPNN seed-0 imbalance score); isotonic per-tier alternative; Gaussian diagnostic-only",
+    "fitted_on": "validation split only (pva0, TPNN seed-0); never test",
+    "primary": "platt",
+    "platt_note": "Platt fitted on validation (TPNN seed-0 imbalance score -> tier, LogisticRegression C=1.0).",
+    "isotonic_note": "Isotonic fitted per tier on validation Gaussian probs (one-vs-rest).",
+    "platt": {
+      "multiclass_brier_score": 0.3188181122440603,
+      "ece_10bins": 0.009847745693078369,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 1,
+          "mean_conf": 0.49934727352309777,
+          "empirical_acc": 0.0
+        },
+        {
+          "bin": 5,
+          "n": 212,
+          "mean_conf": 0.5488635726300855,
+          "empirical_acc": 0.589622641509434
+        },
+        {
+          "bin": 6,
+          "n": 232,
+          "mean_conf": 0.6529548837001443,
+          "empirical_acc": 0.6379310344827587
+        },
+        {
+          "bin": 7,
+          "n": 308,
+          "mean_conf": 0.753374186302053,
+          "empirical_acc": 0.7532467532467533
+        },
+        {
+          "bin": 8,
+          "n": 592,
+          "mean_conf": 0.8598717092761987,
+          "empirical_acc": 0.856418918918919
+        },
+        {
+          "bin": 9,
+          "n": 304,
+          "mean_conf": 0.9129270673715982,
+          "empirical_acc": 0.9078947368421053
+        }
+      ],
+      "per_tier": [
+        {
+          "tier": 0,
+          "label": "physical>cognitive",
+          "mean_pred_prob": 0.17698604290020983,
+          "empirical_freq": 0.15949060036385687,
+          "n": 263
+        },
+        {
+          "tier": 1,
+          "label": "balanced",
+          "mean_pred_prob": 0.6670381184417419,
+          "empirical_freq": 0.6694966646452395,
+          "n": 1104
+        },
+        {
+          "tier": 2,
+          "label": "cognitive>physical",
+          "mean_pred_prob": 0.1559758386580484,
+          "empirical_freq": 0.17101273499090358,
+          "n": 282
+        }
+      ]
+    },
+    "isotonic": {
+      "multiclass_brier_score": 0.3224626545382396,
+      "ece_10bins": 0.023669441818702484,
+      "reliability_bins": [
+        {
+          "bin": 5,
+          "n": 193,
+          "mean_conf": 0.569672469248608,
+          "empirical_acc": 0.5647668393782384
+        },
+        {
+          "bin": 6,
+          "n": 183,
+          "mean_conf": 0.6464722474165535,
+          "empirical_acc": 0.6502732240437158
+        },
+        {
+          "bin": 7,
+          "n": 531,
+          "mean_conf": 0.7548525122464342,
+          "empirical_acc": 0.7570621468926554
+        },
+        {
+          "bin": 8,
+          "n": 249,
+          "mean_conf": 0.8436296779737016,
+          "empirical_acc": 0.8714859437751004
+        },
+        {
+          "bin": 9,
+          "n": 493,
+          "mean_conf": 0.9498560204657133,
+          "empirical_acc": 0.8904665314401623
+        }
+      ],
+      "per_tier": [
+        {
+          "tier": 0,
+          "label": "physical>cognitive",
+          "mean_pred_prob": 0.1790518891220512,
+          "empirical_freq": 0.15949060036385687,
+          "n": 263
+        },
+        {
+          "tier": 1,
+          "label": "balanced",
+          "mean_pred_prob": 0.6667672253732316,
+          "empirical_freq": 0.6694966646452395,
+          "n": 1104
+        },
+        {
+          "tier": 2,
+          "label": "cognitive>physical",
+          "mean_pred_prob": 0.15418088550471729,
+          "empirical_freq": 0.17101273499090358,
+          "n": 282
+        }
+      ]
+    },
+    "gaussian_diagnostic": {
+      "multiclass_brier_score": 0.32003961153030547,
+      "ece_10bins": 0.015071499221039276,
+      "reliability_bins": [
+        {
+          "bin": 5,
+          "n": 245,
+          "mean_conf": 0.5504418336820591,
+          "empirical_acc": 0.6
+        },
+        {
+          "bin": 6,
+          "n": 270,
+          "mean_conf": 0.6546030740784651,
+          "empirical_acc": 0.662962962962963
+        },
+        {
+          "bin": 7,
+          "n": 327,
+          "mean_conf": 0.7556121927178872,
+          "empirical_acc": 0.7675840978593272
+        },
+        {
+          "bin": 8,
+          "n": 633,
+          "mean_conf": 0.861608775633491,
+          "empirical_acc": 0.8657187993680885
+        },
+        {
+          "bin": 9,
+          "n": 174,
+          "mean_conf": 0.9141521640026855,
+          "empirical_acc": 0.9367816091954023
+        }
+      ],
+      "per_tier": [
+        {
+          "tier": 0,
+          "label": "physical>cognitive",
+          "mean_pred_prob": 0.1742946660518696,
+          "empirical_freq": 0.15949060036385687,
+          "n": 263
+        },
+        {
+          "tier": 1,
+          "label": "balanced",
+          "mean_pred_prob": 0.6656654401542709,
+          "empirical_freq": 0.6694966646452395,
+          "n": 1104
+        },
+        {
+          "tier": 2,
+          "label": "cognitive>physical",
+          "mean_pred_prob": 0.16003989379385963,
+          "empirical_freq": 0.17101273499090358,
+          "n": 282
+        }
+      ],
+      "fitted_on": "not fitted; Gaussian diagnostic (val_resid_var + ensemble var, normality assumed, not verified)"
+    }
+  },
+  "ordinal_sensitivity": {
+    "method": "one-hot ordinal recoding of Likert/health/education scales, TPNN seed-0 retrained; primary continuous inputs unchanged",
+    "ordinal_variables": [
+      "P1HSCALE",
+      "X12PAR1ED_I"
+    ],
+    "skipped_variables": [
+      {
+        "variable": "X1TCHAPP",
+        "reason": "49 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X2TCHAPP",
+        "reason": "42 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X1TCHCON",
+        "reason": "19 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X2TCHCON",
+        "reason": "19 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X1TCHPER",
+        "reason": "25 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X2TCHPER",
+        "reason": "25 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X1TCHEXT",
+        "reason": "23 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X2TCHEXT",
+        "reason": "24 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X1TCHINT",
+        "reason": "19 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X2TCHINT",
+        "reason": "18 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X1PRNAPP",
+        "reason": "22 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X2PRNAPP",
+        "reason": "26 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X1PRNCON",
+        "reason": "22 distinct train values (>10, not Likert-like)"
+      },
+      {
+        "variable": "X2PRNCON",
+        "reason": "22 distinct train values (>10, not Likert-like)"
+      }
+    ],
+    "levels_per_variable": {
+      "P1HSCALE": [
+        -0.6046537756919861,
+        0.7504419088363647,
+        2.1055376529693604,
+        3.4606332778930664
+      ],
+      "X12PAR1ED_I": [
+        -1.9573038816452026,
+        -1.4180296659469604,
+        -0.8787553906440735,
+        -0.3394812047481537,
+        0.1997930258512497,
+        0.7390672564506531,
+        1.27834153175354,
+        1.8176157474517822
+      ]
+    },
+    "n_features_continuous": 95,
+    "n_features_ordinal": 105,
+    "test_mse_continuous_seed0": {
+      "cognitive": 0.3213527202606201,
+      "physical": 0.3012755513191223,
+      "imbalance": 0.6274255514144897
+    },
+    "test_mse_ordinal_seed0": {
+      "cognitive": 0.31665992736816406,
+      "physical": 0.3036901652812958,
+      "imbalance": 0.6109219193458557
+    },
+    "test_mse_delta_ordinal_minus_continuous": {
+      "cognitive": -0.004692792892456055,
+      "physical": 0.002414613962173462,
+      "imbalance": -0.016503632068634033
+    },
+    "note": "Sensitivity only (one seed, TPNN only, same seed/config/lambda as the continuous seed-0 model). A large delta means the continuous coding matters for that target; it does not by itself justify switching the primary coding."
+  },
+  "noise_sweep": [
+    {
+      "sigma": 0.0,
+      "cognitive_MSE": 0.3213527202606201,
+      "physical_MSE": 0.3012755513191223,
+      "imbalance_MSE": 0.6274255514144897
+    },
+    {
+      "sigma": 0.1,
+      "cognitive_MSE": 0.3236607313156128,
+      "physical_MSE": 0.30254459381103516,
+      "imbalance_MSE": 0.6287150979042053
+    },
+    {
+      "sigma": 0.25,
+      "cognitive_MSE": 0.3344985246658325,
+      "physical_MSE": 0.32166001200675964,
+      "imbalance_MSE": 0.6558125615119934
+    },
+    {
+      "sigma": 0.5,
+      "cognitive_MSE": 0.3707955777645111,
+      "physical_MSE": 0.40038996934890747,
+      "imbalance_MSE": 0.7854138612747192
+    },
+    {
+      "sigma": 1.0,
+      "cognitive_MSE": 0.5273234844207764,
+      "physical_MSE": 0.738531768321991,
+      "imbalance_MSE": 1.2541375160217285
+    }
+  ],
+  "missing_feature_blocks": [
+    {
+      "block": "cognitive_inputs",
+      "n_cols": 23,
+      "cognitive_MSE": 0.8842708468437195,
+      "physical_MSE": 0.3012755513191223,
+      "imbalance_MSE": 1.1367428302764893
+    },
+    {
+      "block": "physical_inputs",
+      "n_cols": 8,
+      "cognitive_MSE": 0.3213527202606201,
+      "physical_MSE": 1.1565699577331543,
+      "imbalance_MSE": 1.412693738937378
+    },
+    {
+      "block": "shared_demographics_SES",
+      "n_cols": 26,
+      "cognitive_MSE": 0.38392749428749084,
+      "physical_MSE": 0.4353838264942169,
+      "imbalance_MSE": 0.731587290763855
+    },
+    {
+      "block": "kindergarten_IRT_scores",
+      "n_cols": 5,
+      "cognitive_MSE": 0.7178630232810974,
+      "physical_MSE": 0.3012755513191223,
+      "imbalance_MSE": 0.9790935516357422
+    },
+    {
+      "block": "kindergarten_height_weight_bmi",
+      "n_cols": 6,
+      "cognitive_MSE": 0.3213527202606201,
+      "physical_MSE": 1.1532490253448486,
+      "imbalance_MSE": 1.4108390808105469
+    }
+  ],
+  "calibration_imbalance_deciles": [
+    {
+      "decile": 0,
+      "mean_pred": -2.1551291942596436,
+      "mean_obs": -1.8943383693695068,
+      "n": 165
+    },
+    {
+      "decile": 1,
+      "mean_pred": -1.2642117738723755,
+      "mean_obs": -1.308302640914917,
+      "n": 165
+    },
+    {
+      "decile": 2,
+      "mean_pred": -0.8000827431678772,
+      "mean_obs": -0.7890186905860901,
+      "n": 165
+    },
+    {
+      "decile": 3,
+      "mean_pred": -0.44650325179100037,
+      "mean_obs": -0.35305705666542053,
+      "n": 165
+    },
+    {
+      "decile": 4,
+      "mean_pred": -0.14315687119960785,
+      "mean_obs": -0.03389881178736687,
+      "n": 164
+    },
+    {
+      "decile": 5,
+      "mean_pred": 0.1405348777770996,
+      "mean_obs": 0.15287131071090698,
+      "n": 165
+    },
+    {
+      "decile": 6,
+      "mean_pred": 0.4552745819091797,
+      "mean_obs": 0.5343416929244995,
+      "n": 165
+    },
+    {
+      "decile": 7,
+      "mean_pred": 0.779937207698822,
+      "mean_obs": 0.8624367713928223,
+      "n": 165
+    },
+    {
+      "decile": 8,
+      "mean_pred": 1.1804312467575073,
+      "mean_obs": 1.1891146898269653,
+      "n": 165
+    },
+    {
+      "decile": 9,
+      "mean_pred": 1.8379392623901367,
+      "mean_obs": 1.9339045286178589,
+      "n": 165
+    }
+  ],
+  "calibration_imbalance_slope_intercept": [
+    0.9807740282338475,
+    0.07008216006084646
+  ],
+  "probabilistic_tier_calibration": {
+    "assumption_caveat": "PATCH B M16: the Brier/ECE reported here are for the PRIMARY Platt-calibrated tier probabilities (validation-fitted; see tier_calibration). The Gaussian predictive distribution N(mu, val_resid_var + ensemble_var) is diagnostic-only - normality is NOT verified, so its ECE/Brier (in tier_calibration['gaussian_diagnostic']) must not be presented as probabilistic calibration. Use the split-conformal interval (conformal_imbalance) for distribution-free uncertainty.",
+    "primary_method": "platt (validation-fitted)",
+    "tier_calibration": {
+      "method": "Platt primary (LogisticRegression on validation TPNN seed-0 imbalance score); isotonic per-tier alternative; Gaussian diagnostic-only",
+      "fitted_on": "validation split only (pva0, TPNN seed-0); never test",
+      "primary": "platt",
+      "platt_note": "Platt fitted on validation (TPNN seed-0 imbalance score -> tier, LogisticRegression C=1.0).",
+      "isotonic_note": "Isotonic fitted per tier on validation Gaussian probs (one-vs-rest).",
+      "platt": {
+        "multiclass_brier_score": 0.3188181122440603,
+        "ece_10bins": 0.009847745693078369,
+        "reliability_bins": [
+          {
+            "bin": 4,
+            "n": 1,
+            "mean_conf": 0.49934727352309777,
+            "empirical_acc": 0.0
+          },
+          {
+            "bin": 5,
+            "n": 212,
+            "mean_conf": 0.5488635726300855,
+            "empirical_acc": 0.589622641509434
+          },
+          {
+            "bin": 6,
+            "n": 232,
+            "mean_conf": 0.6529548837001443,
+            "empirical_acc": 0.6379310344827587
+          },
+          {
+            "bin": 7,
+            "n": 308,
+            "mean_conf": 0.753374186302053,
+            "empirical_acc": 0.7532467532467533
+          },
+          {
+            "bin": 8,
+            "n": 592,
+            "mean_conf": 0.8598717092761987,
+            "empirical_acc": 0.856418918918919
+          },
+          {
+            "bin": 9,
+            "n": 304,
+            "mean_conf": 0.9129270673715982,
+            "empirical_acc": 0.9078947368421053
+          }
+        ],
+        "per_tier": [
+          {
+            "tier": 0,
+            "label": "physical>cognitive",
+            "mean_pred_prob": 0.17698604290020983,
+            "empirical_freq": 0.15949060036385687,
+            "n": 263
+          },
+          {
+            "tier": 1,
+            "label": "balanced",
+            "mean_pred_prob": 0.6670381184417419,
+            "empirical_freq": 0.6694966646452395,
+            "n": 1104
+          },
+          {
+            "tier": 2,
+            "label": "cognitive>physical",
+            "mean_pred_prob": 0.1559758386580484,
+            "empirical_freq": 0.17101273499090358,
+            "n": 282
+          }
+        ]
+      },
+      "isotonic": {
+        "multiclass_brier_score": 0.3224626545382396,
+        "ece_10bins": 0.023669441818702484,
+        "reliability_bins": [
+          {
+            "bin": 5,
+            "n": 193,
+            "mean_conf": 0.569672469248608,
+            "empirical_acc": 0.5647668393782384
+          },
+          {
+            "bin": 6,
+            "n": 183,
+            "mean_conf": 0.6464722474165535,
+            "empirical_acc": 0.6502732240437158
+          },
+          {
+            "bin": 7,
+            "n": 531,
+            "mean_conf": 0.7548525122464342,
+            "empirical_acc": 0.7570621468926554
+          },
+          {
+            "bin": 8,
+            "n": 249,
+            "mean_conf": 0.8436296779737016,
+            "empirical_acc": 0.8714859437751004
+          },
+          {
+            "bin": 9,
+            "n": 493,
+            "mean_conf": 0.9498560204657133,
+            "empirical_acc": 0.8904665314401623
+          }
+        ],
+        "per_tier": [
+          {
+            "tier": 0,
+            "label": "physical>cognitive",
+            "mean_pred_prob": 0.1790518891220512,
+            "empirical_freq": 0.15949060036385687,
+            "n": 263
+          },
+          {
+            "tier": 1,
+            "label": "balanced",
+            "mean_pred_prob": 0.6667672253732316,
+            "empirical_freq": 0.6694966646452395,
+            "n": 1104
+          },
+          {
+            "tier": 2,
+            "label": "cognitive>physical",
+            "mean_pred_prob": 0.15418088550471729,
+            "empirical_freq": 0.17101273499090358,
+            "n": 282
+          }
+        ]
+      },
+      "gaussian_diagnostic": {
+        "multiclass_brier_score": 0.32003961153030547,
+        "ece_10bins": 0.015071499221039276,
+        "reliability_bins": [
+          {
+            "bin": 5,
+            "n": 245,
+            "mean_conf": 0.5504418336820591,
+            "empirical_acc": 0.6
+          },
+          {
+            "bin": 6,
+            "n": 270,
+            "mean_conf": 0.6546030740784651,
+            "empirical_acc": 0.662962962962963
+          },
+          {
+            "bin": 7,
+            "n": 327,
+            "mean_conf": 0.7556121927178872,
+            "empirical_acc": 0.7675840978593272
+          },
+          {
+            "bin": 8,
+            "n": 633,
+            "mean_conf": 0.861608775633491,
+            "empirical_acc": 0.8657187993680885
+          },
+          {
+            "bin": 9,
+            "n": 174,
+            "mean_conf": 0.9141521640026855,
+            "empirical_acc": 0.9367816091954023
+          }
+        ],
+        "per_tier": [
+          {
+            "tier": 0,
+            "label": "physical>cognitive",
+            "mean_pred_prob": 0.1742946660518696,
+            "empirical_freq": 0.15949060036385687,
+            "n": 263
+          },
+          {
+            "tier": 1,
+            "label": "balanced",
+            "mean_pred_prob": 0.6656654401542709,
+            "empirical_freq": 0.6694966646452395,
+            "n": 1104
+          },
+          {
+            "tier": 2,
+            "label": "cognitive>physical",
+            "mean_pred_prob": 0.16003989379385963,
+            "empirical_freq": 0.17101273499090358,
+            "n": 282
+          }
+        ],
+        "fitted_on": "not fitted; Gaussian diagnostic (val_resid_var + ensemble var, normality assumed, not verified)"
+      }
+    },
+    "val_residual_variance": 0.6740529537200928,
+    "multiclass_brier_score": 0.3188181122440603,
+    "ece_10bins": 0.009847745693078369,
+    "reliability_bins": [
+      {
+        "bin": 4,
+        "n": 1,
+        "mean_conf": 0.49934727352309777,
+        "empirical_acc": 0.0
+      },
+      {
+        "bin": 5,
+        "n": 212,
+        "mean_conf": 0.5488635726300855,
+        "empirical_acc": 0.589622641509434
+      },
+      {
+        "bin": 6,
+        "n": 232,
+        "mean_conf": 0.6529548837001443,
+        "empirical_acc": 0.6379310344827587
+      },
+      {
+        "bin": 7,
+        "n": 308,
+        "mean_conf": 0.753374186302053,
+        "empirical_acc": 0.7532467532467533
+      },
+      {
+        "bin": 8,
+        "n": 592,
+        "mean_conf": 0.8598717092761987,
+        "empirical_acc": 0.856418918918919
+      },
+      {
+        "bin": 9,
+        "n": 304,
+        "mean_conf": 0.9129270673715982,
+        "empirical_acc": 0.9078947368421053
+      }
+    ]
+  }
+}

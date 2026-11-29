@@ -1,0 +1,51 @@
+{
+  "status": "exploratory cross-cohort feasibility (NOT external validation)",
+  "harmonisation_map": {
+    "sex": {
+      "harmonised": "sex",
+      "coding": "1=male, 2=female (CDC coding; VERIFY against the Young Lives codebook before use)",
+      "source_note": "Young Lives sex variable, recoded to CDC 1/2 if needed"
+    },
+    "age_k_months": {
+      "harmonised": "age_k_months",
+      "coding": "months (numeric)",
+      "source_note": "Baseline-round age in months"
+    },
+    "height_k_cm": {
+      "harmonised": "height_k_cm",
+      "coding": "cm (numeric, measured height)",
+      "source_note": "Baseline-round measured height, converted to cm if stored in other units"
+    },
+    "cog_k": {
+      "harmonised": "cog_k",
+      "coding": "raw score (numeric); standardised within cohort in Section 11",
+      "source_note": "Baseline-round cognitive assessment score (cohort-specific instrument - instruments differ from ECLS-K and by Young Lives country/round, so only within-cohort z-scores are comparable, never raw scores)"
+    },
+    "age_t_months": {
+      "harmonised": "age_t_months",
+      "coding": "months (numeric)",
+      "source_note": "Target-round age in months"
+    },
+    "height_t_cm": {
+      "harmonised": "height_t_cm",
+      "coding": "cm (numeric, measured height)",
+      "source_note": "Target-round measured height, converted to cm if stored in other units"
+    },
+    "cog_t": {
+      "harmonised": "cog_t",
+      "coding": "raw score (numeric); standardised within cohort in Section 11",
+      "source_note": "Target-round cognitive assessment score (cohort-specific instrument; same comparability caveat as cog_k)"
+    }
+  },
+  "harmonised_derived_columns": {
+    "haz_k": "CDC 2000 LMS HAZ from height_k_cm + age_k_months + sex (BIV bounds [-5, +4])",
+    "haz_t": "CDC 2000 LMS HAZ from height_t_cm + age_t_months + sex (BIV bounds [-5, +4])",
+    "cog_k_z / haz_k_z / cog_t_z / haz_t_z": "within-cohort z-scores (ECLS-K: train split only; Young Lives: full cohort, no train split - see Limitations item 12)",
+    "y_imb": "cog_t_z - haz_t_z (derived, secondary - same caveat as the ECLS-K imbalance target)"
+  },
+  "expected_path": "/content/TPNN_colab_run/data/young_lives/young_lives_harmonized.csv",
+  "zero_shot": {
+    "status": "skipped",
+    "reason": "Young Lives data not supplied (UK Data Service Safeguarded Data; EUL required). No cross-cohort result exists."
+  }
+}

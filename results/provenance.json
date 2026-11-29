@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "eclsk_zip": {
+      "url": "https://nces.ed.gov/ecls/data/2019/ChildK5p.zip",
+      "path": "/content/TPNN_colab_run/data/eclsk2011/ChildK5p.zip",
+      "bytes": 482830462,
+      "sha256": "5ea3967415752fa6c94a5faae5961608b6de117435c3aa6114a319d277a5ddc6"
+    },
+    "eclsk_dct": {
+      "url": "https://nces.ed.gov/ecls/data/2019/ECLSK2011_K5PUF.dct",
+      "path": "/content/TPNN_colab_run/data/eclsk2011/ECLSK2011_K5PUF.dct",
+      "bytes": 2261148,
+      "sha256": "bf444845a2784545b0941bfa71ffbb49f50221969eda01d3367cdbedd56bb7b7"
+    },
+    "cdc_stature": {
+      "url": "https://www.cdc.gov/growthcharts/data/zscore/statage.csv",
+      "path": "/content/TPNN_colab_run/data/cdc/statage.csv",
+      "bytes": 66087,
+      "sha256": "45130d2a9d7c50c54a47e7ba626b66c61d4554bc2d901198cedd9419a53f7251"
+    }
+  },
+  "survey_design": {
+    "weight_candidate": "W9C19P_20",
+    "weight_available_in_dct": true,
+    "weight_label": "W9 (C1C2C9)(P1_P2) FS WGT",
+    "weight_label_is_weight": true,
+    "weight_extracted": true,
+    "weight_manual_verification_required": true,
+    "psuid_available_in_dct": true,
+    "psuid_label": "ORIGINAL SAMPLED PSU ID",
+    "psuid_extracted": true,
+    "psuid_note": "PSUID (original sampled PSU ID) is extracted for record-keeping; no PSU/strata design-based variance is computed in this notebook - school-cluster bootstrap is the inference (see Limitations)."
+  },
+  "eclsk_extract": {
+    "dat_member": "childK5p.dat",
+    "extractor_used": "unzip -p",
+    "n_lines_per_record": 27,
+    "n_records": 18174,
+    "n_variables_extracted": 117,
+    "extract_csv": "/content/TPNN_colab_run/data/eclsk2011/eclsk_extract.csv"
+  }
+}

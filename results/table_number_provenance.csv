@@ -1,0 +1,25 @@
+Paper Quantity / Table,Computed Value,Source JSON in Drive,JSON Key Path
+Raw ECLS-K records & SHA-256 checksums,"18,174 rows",provenance.json,"sources.*, eclsk_extract"
+Table 0: Attrition (included vs excluded),"inc=11,074 (60.9%), exc=7,100",attrition_analysis.json,"n_included, n_excluded, covariates[*]"
+"Analysis cohort N, school clusters & largest cluster","N=11,074, 891 clusters, max=40",data_audit.json,"n_children, n_schools_groups, largest_school_cluster_children"
+"Train / Val / Test split sizes, % & 0 overlaps","{'train': 7752, 'val': 1673, 'test': 1649} (train=70.00%, val=15.11%, test=14.89%)",dataset_build.json,"split_sizes, split_pcts, split_id_overlaps"
+Max |r| leakage check (cog/phy/imb),0.7161 / 0.7327 / 0.4907,data_audit.json,leakage_check.max_abs_r
+OLS determinism check test R^2,0.6413 / 0.7085 / 0.6561,data_audit.json,deterministic_target_check
+"Target correlation corr(Y_cog, Y_phy) (train / test)","train=0.0515, test=0.0593",data_audit.json,"target_correlation_cog_phy_train, target_correlation_cog_phy_test"
+KS train-vs-test shift p-values,"cog=7.71e-01, phy=0.3968, imb=0.6777",data_audit.json,ks_train_vs_test_targets
+Equal-budget tuning winners (Standard & Hard),Std Ridge=28.48; Hard Ridge=28.48,"tuning.json, tuning_hard.json",models.*.best
+"Sanity tests (init, 32-overfit, rand-label w/ perm val, dead ReLU)",init=5.795; overfit=0.0000; dead=0.0%,sanity_tests.json,"initial_loss, tiny_batch_overfit, random_labels_test_R2, random_labels_val_permuted, dead_relu_fraction_train"
+Table 1A (Standard): 9 models (incl. Persistence) per-seed,"10 seeds, N_test=1,649",model_results.json,summary.*
+Table 1B (Standard): Separate multi-seed ensemble results,10-seed ensembles (stochastic models),ensemble_results.json,models.*
+Table 2 (Standard): Primary school-cluster bootstrap + Holm (secondary: per-seed Wilcoxon),"24 comparisons, n_test_school_clusters=144, B=20,000",stats.json,"n_test_school_clusters, bootstrap_iters, comparisons[*]"
+Table 3 (Standard): Per-seed 3-class tier Macro-F1 & P/R/F1,thr=+/-1.377,tiers.json,models.*
+Table 1A/1B/2/3-Hard (Hard Variant): no earlier achievement scores or body measures,"d_hard=73, 21 comparisons","model_results_hard.json, ensemble_results_hard.json, stats_hard.json, tiers_hard.json","summary.*, models.*, comparisons[*]"
+Learning & sample-size curves,"best_epoch=7, 4 sample sizes",learning_curves.json,"epoch_history, train_size_curve"
+"Noise sweep, missing blocks, calibration & ECE/Brier","slope=0.981, ECE=0.0098",robustness_calibration.json,"noise_sweep, missing_feature_blocks, calibration_*, probabilistic_tier_calibration"
+"Table 4: Params, FLOPs, train & inference times","TPNN params=5,250, FLOPs=10,304",complexity.json,models.*
+Exploratory cross-cohort feasibility (Young Lives),"exploratory=True, executed=False",external_validation.json,"exploratory, executed, *"
+Legacy D1 & D3 pitfalls case study,"D1 mode=synthetic_mirror_demo, D3 mode=synthetic_mirror_demo",pitfalls_audit.json,"legacy_D1, legacy_D3"
+"Table 5: Forecast horizon analysis (K W1-2, up to W4, up to W7 -> W9)","5 horizons, incl. per-horizon Persistence",horizon_analysis.json,"horizons.*.summary, horizons.*.stats"
+Table 6: Gain target (Y_gain = target - train-fit persistence),"8 models, test gain corr=0.1268",gain_target_analysis.json,"summary.*, stats.*, target_variance_and_corr"
+Table 7: Extra .dct-verified physical-pathway inputs,+10 physical vars (d=115),extra_physical_inputs.json,"added_physical_inputs, summary.*, delta_mse_vs_standard"
+Table 8: School-grouped 5-fold cross-validation (mean +/- SD across folds),"5 folds, 9 models, seeds/fold=[0, 1, 2]",cv5_school_grouped.json,"folds[*], summary_across_folds.*"
